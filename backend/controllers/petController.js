@@ -38,12 +38,12 @@ export const getPetsByUser = async (req, res) => {
 
 export const addPet = async (req, res) => {
   try {
-    const { name, species, age } = req.body;
+    const { name, species, age, ageUnit = "year" } = req.body;
     let { img } = req.body;
     const userId = req.user._id.toString();
 
     // Kiểm tra các trường bắt buộc
-    if (!name || !species || age == null || age === "" || !Number.isFinite(Number(age)) || Number(age) < 0) {
+    if (!["year","month"].includes(ageUnit) || !name || !species || age == null || age === "" || !Number.isFinite(Number(age)) || Number(age) < 0) {
       return res
         .status(400)
         .json({ error: "Pet must have a name, species, and age" });
@@ -59,7 +59,7 @@ export const addPet = async (req, res) => {
     const newPet = new Pet({
       name,
       species,
-      age:Number(age), // Lưu trường age vào DB
+      age:Number(age), ageUnit, // Lưu trường age vào DB
       owner: userId,
       img: imgUrl,
     });
@@ -110,7 +110,8 @@ export const updatePet = async (req, res) => {
     pet.name = req.body.name || pet.name; // Cập nhật tên thú cưng (nếu có)
     pet.species = req.body.species || pet.species;
     if(req.body.age!==undefined){if(req.body.age===null||req.body.age===""||!Number.isFinite(Number(req.body.age))||Number(req.body.age)<0)return res.status(400).json({error:"Tuổi không hợp lệ"});pet.age=Number(req.body.age);} // Cập nhật loại thú cưng (nếu có)
-    pet.img = req.body.img || pet.img; // Cập nhật ảnh (nếu có)
+    if(req.body.ageUnit !== undefined){if(!["year","month"].includes(req.body.ageUnit))return res.status(400).json({error:"Đơn vị tuổi không hợp lệ"});pet.ageUnit=req.body.ageUnit;}
+    if(req.body.img && req.body.img!==pet.img) pet.img=await storeImage(req.body.img); // Cập nhật ảnh (nếu có)
 
     await pet.save(); // Lưu lại sự thay đổi
     res.json(pet);

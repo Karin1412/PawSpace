@@ -134,11 +134,11 @@ const ProfilePage = () => {
 									</div>
 								</div>
 							</div>
-							<div className='flex justify-end px-4 mt-5'>
+							<div className='flex justify-end items-center gap-3 flex-wrap px-4 mt-5'>
 								{isMyProfile && <EditProfileModal authUser={authUser} />}
 								{!isMyProfile && user && <Link className='outline-paw' to={'/chat?peer='+user._id}>Nhắn tin</Link>}{!isMyProfile && (
 									<button
-										className='btn btn-outline rounded-full btn-sm'
+										className='solid-paw'
 										onClick={() => follow(user?._id)}
 									>
 										{isPending && "Loading..."}
@@ -188,7 +188,8 @@ const ProfilePage = () => {
 										<span className='text-sm text-slate-500'>{memberSinceDate}</span>
 									</div>
 								</div>
-								<div className='flex gap-2'>
+								<div className='flex gap-3 flex-wrap'>
+                                    <div className='flex gap-1 items-center'><span className='font-bold text-xs'>{(user?.followers || []).filter(id=>(user?.following || []).includes(id)).length}</span><span className='text-slate-500 text-xs'>Bạn bè</span></div>
 									<div className='flex gap-1 items-center'>
 										<span className='font-bold text-xs'>{user?.following.length}</span>
 										<span className='text-slate-500 text-xs'>Following</span>

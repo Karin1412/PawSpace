@@ -45,10 +45,12 @@ function App() {
 			}
 		},
 		retry: false,
+        staleTime: 60000,
+        refetchOnWindowFocus: false,
 	});
 
 	const qc = useQueryClient();
-	useEffect(() => { if (!authUser?._id || authUser.role === "admin") return; const s = io(); const refresh = () => { for (const key of ["chatUsers", "chat", "noticeCount", "userProfile", "authUser"]) qc.invalidateQueries({ queryKey: [key] }); }; for (const event of ["message:new", "message:read", "notification:new", "notification:read"]) s.on(event, refresh); s.on("post:changed", () => qc.invalidateQueries()); s.on("connect", refresh); s.on("account:locked", () => { qc.setQueryData(["authUser"], null); qc.invalidateQueries({ queryKey: ["authUser"] }); }); return () => s.disconnect() }, [authUser?._id, authUser?.role, qc]);
+	useEffect(() => { if (!authUser?._id || authUser.role === "admin") return; const s = io(); const refresh = () => { for (const key of ["chatUsers", "chat", "noticeCount", "userProfile", "authUser"]) qc.invalidateQueries({ queryKey: [key] }); }; for (const event of ["message:new", "message:read", "notification:new"]) s.on(event, refresh); s.on("notification:read",()=>qc.invalidateQueries({queryKey:["noticeCount"]})); s.on("post:changed", () => {for(const key of ["posts","hub","postDetail","saved"]) qc.invalidateQueries({queryKey:[key]});}); s.on("connect", refresh); s.on("account:locked", () => { qc.setQueryData(["authUser"], null); qc.invalidateQueries({ queryKey: ["authUser"] }); }); return () => s.disconnect() }, [authUser?._id, authUser?.role, qc]);
 	if (isLoading) {
 		return (
 			<div className='h-screen flex justify-center items-center'>

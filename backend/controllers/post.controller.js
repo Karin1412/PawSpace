@@ -55,6 +55,8 @@ export const deletePost = async (req, res) => {
 		}
 
 		await Post.findByIdAndDelete(req.params.id);
+        await Post.db.model("Bookmark").deleteMany({post:req.params.id});
+        req.app.get("io")?.emit("post:changed");
 
 		res.status(200).json({ message: "Post deleted successfully" });
 	} catch (error) {
@@ -86,7 +88,8 @@ export const commentOnPost = async (req, res) => {
         if(String(userId)!==String(post.user)){await Notification.create({from:userId,to:post.user,type:"comment",post:postId});req.app.get("io")?.to("user:"+post.user).emit("notification:new");}
         await post.populate("comments.user","username fullName profileImg");
 
-		res.status(200).json(post);
+		req.app.get("io")?.emit("post:changed");
+        res.status(200).json(post);
 	} catch (error) {
 		console.log("Error in commentOnPost controller: ", error);
 		res.status(500).json({ error: "Internal server error" });
@@ -113,13 +116,13 @@ export const likeUnlikePost = async (req, res) => {
 			await User.updateOne({ _id: userId }, { $pull: { likedPosts: postId } });
 
 			const updatedLikes = post.likes.filter((id) => id.toString() !== userId.toString());
-			res.status(200).json(updatedLikes);
+			req.app.get("io")?.emit("post:changed");
+            res.status(200).json(updatedLikes);
 		} else {
 			// Like post
-			post.likes.push(userId);
-			await User.updateOne({ _id: userId }, { $push: { likedPosts: postId } });
-			await post.save();
-
+			await Post.updateOne({_id:postId},{$addToSet:{likes:userId}});
+			await User.updateOne({ _id: userId }, { $addToSet: { likedPosts: postId } });
+			
 			const notification = new Notification({
 				from: userId,
 				to: post.user,
@@ -127,8 +130,9 @@ export const likeUnlikePost = async (req, res) => {
 			});
 			if(String(userId)!==String(post.user)){await notification.save();req.app.get("io")?.to("user:"+post.user).emit("notification:new");}
 
-			const updatedLikes = post.likes;
-			res.status(200).json(updatedLikes);
+			const updatedLikes = (await Post.findById(postId)).likes;
+			req.app.get("io")?.emit("post:changed");
+            res.status(200).json(updatedLikes);
 		}
 	} catch (error) {
 		console.log("Error in likeUnlikePost controller: ", error);

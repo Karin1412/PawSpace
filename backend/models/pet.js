@@ -14,6 +14,7 @@ const petSchema = new mongoose.Schema(
       type: Number, min:0, // Thêm trường age
       required: true,
     },
+    ageUnit: { type: String, enum: ["year", "month"], default: "year" },
     owner: {
       type: mongoose.Schema.Types.ObjectId,
       ref: "User", // Reference to the User model

@@ -17,7 +17,8 @@ const Post = ({ post }) => {
 	const { data: authUser } = useQuery({ queryKey: ["authUser"] });
 	const queryClient = useQueryClient();
 	const postOwner = post.user; const {data:saved=[]}=useQuery({queryKey:['saved'],queryFn:async()=> (await apiFetch('/api/v2/bookmarks')).json()}); const bookmarked=saved.some(x=>x.post?._id===post._id);
-	const isLiked = post.likes.includes(authUser._id);
+	const [likes,setLikes]=useState(post.likes); useEffect(()=>setLikes(post.likes),[post.likes]);
+ const isLiked = likes.includes(authUser._id);
 
 	const isMyPost = authUser._id === post.user._id;
 
@@ -60,24 +61,10 @@ const Post = ({ post }) => {
 				throw new Error(error);
 			}
 		},
-		onSuccess: (updatedLikes) => {
-			// this is not the best UX, bc it will refetch all posts
-			// queryClient.invalidateQueries({ queryKey: ["posts"] }); queryClient.invalidateQueries({queryKey:["hub"]});
-
-			// instead, update the cache directly for that post
-			queryClient.invalidateQueries({queryKey:["hub"]});
-			queryClient.setQueryData(["posts"], (oldData) => {
-				return oldData?.map((p) => {
-					if (p._id === post._id) {
-						return { ...p, likes: updatedLikes };
-					}
-					return p;
-				});
-			});
-		},
-		onError: (error) => {
-			toast.error(error.message);
-		},
+        onMutate: () => {const previous=likes;setLikes(isLiked?likes.filter(id=>id!==authUser._id):[...likes,authUser._id]);return previous;},
+        onSuccess: updatedLikes => {setLikes(updatedLikes);},
+        onError: (error,variables,previous) => {if(previous)setLikes(previous);toast.error(error.message);},
+        onSettled: () => {for(const key of ['posts','hub','postDetail','saved'])queryClient.invalidateQueries({queryKey:[key]});},
 	});
 
 	const { mutate: commentPost, isPending: isCommenting } = useMutation({
@@ -240,7 +227,7 @@ const Post = ({ post }) => {
 										isLiked ? "text-pink-500" : "text-slate-500"
 									}`}
 								>
-									{post.likes.length}
+									{likes.length}
 								</span>
 							</div>
 						</div>
