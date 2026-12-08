@@ -11,7 +11,8 @@ const petSchema = new mongoose.Schema(
       required: true,
     },
     age: {
-      type: Number, min:0, // Thêm trường age
+      type: Number,
+      min: 0, // Thêm trường age
       required: true,
     },
     ageUnit: { type: String, enum: ["year", "month"], default: "year" },
@@ -24,7 +25,7 @@ const petSchema = new mongoose.Schema(
       type: String,
     },
   },
-  { timestamps: true }
+  { timestamps: true },
 );
 
 const Pet = mongoose.model("Pet", petSchema);

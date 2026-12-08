@@ -9,7 +9,8 @@ const Pet = ({ pet }) => {
       <div>
         <h3 className="text-lg font-bold">{pet.name}</h3>
         <p className="text-gray-400">
-          {pet.species}, {pet.age} {pet.ageUnit === "month" ? "month" : "year"}{Number(pet.age)===1?"":"s"} old
+          {pet.species}, {pet.age} {pet.ageUnit === "month" ? "month" : "year"}
+          {Number(pet.age) === 1 ? "" : "s"} old
         </p>
       </div>
     </div>

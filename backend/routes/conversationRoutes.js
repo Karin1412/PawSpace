@@ -2,7 +2,8 @@ import express from "express";
 import {
   createOrUpdateConversation,
   getConversation,
-  getRecentChats,markRead,
+  getRecentChats,
+  markRead,
 } from "../controllers/conversationController.js";
 import { protectRoute } from "../middleware/protectRoute.js";
 
@@ -15,7 +16,7 @@ router.post("/send", protectRoute, createOrUpdateConversation);
 router.get("/conversation/:receiverId", protectRoute, getConversation);
 
 // Lấy danh sách các cuộc trò chuyện gần đây
-router.post("/read/:receiverId",protectRoute,markRead);
+router.post("/read/:receiverId", protectRoute, markRead);
 router.get("/recent", protectRoute, getRecentChats);
 
 export default router;

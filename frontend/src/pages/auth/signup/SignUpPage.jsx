@@ -1,2 +1,4 @@
 import AuthScreen from "../AuthScreen";
-export default function SignUpPage(){return <AuthScreen signup/>;}
+export default function SignUpPage() {
+  return <AuthScreen signup />;
+}

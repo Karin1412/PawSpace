@@ -5,7 +5,7 @@ import CreatePet from "./CreatePet";
 import PetListSkeleton from "../../components/skeletons/PetListSkeleton"; // Import PetListSkeleton
 
 const PetManagementPage = () => {
-  const [revision,R]=useState(0);
+  const [revision, R] = useState(0);
   const [viewType, setViewType] = useState("myPets");
   const [pets, setPets] = useState([]);
   const [isCreatePetOpen, setIsCreatePetOpen] = useState(false); // State để điều khiển popup
@@ -25,9 +25,15 @@ const PetManagementPage = () => {
     };
 
     fetchPets();
-  }, [viewType, isCreatePetOpen,revision]); // Fetch pets khi viewType thay đổi
+  }, [viewType, isCreatePetOpen, revision]); // Fetch pets khi viewType thay đổi
 
-  useEffect(()=>{const f=e=>{if(e.key==="Escape")setIsCreatePetOpen(false)};window.addEventListener("keydown",f);return()=>window.removeEventListener("keydown",f)},[]);
+  useEffect(() => {
+    const f = (e) => {
+      if (e.key === "Escape") setIsCreatePetOpen(false);
+    };
+    window.addEventListener("keydown", f);
+    return () => window.removeEventListener("keydown", f);
+  }, []);
   const toggleCreatePetPopup = () => {
     setIsCreatePetOpen(!isCreatePetOpen); // Đảo ngược trạng thái của popup
   };
@@ -64,13 +70,24 @@ const PetManagementPage = () => {
       {loading ? (
         <PetListSkeleton /> // Hiển thị skeleton khi đang tải
       ) : (
-        <PetList pets={pets} viewType={viewType} onRefresh={()=>R(v=>v+1)} />
+        <PetList
+          pets={pets}
+          viewType={viewType}
+          onRefresh={() => R((v) => v + 1)}
+        />
       )}
 
       {/* CreatePet Popup */}
       {isCreatePetOpen && (
-        <div onClick={e=>{if(e.target===e.currentTarget)setIsCreatePetOpen(false)}} className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50">
-          <div className="pet-modal-wrap"><CreatePet onClose={()=>setIsCreatePetOpen(false)}/></div>
+        <div
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setIsCreatePetOpen(false);
+          }}
+          className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50"
+        >
+          <div className="pet-modal-wrap">
+            <CreatePet onClose={() => setIsCreatePetOpen(false)} />
+          </div>
         </div>
       )}
     </div>
