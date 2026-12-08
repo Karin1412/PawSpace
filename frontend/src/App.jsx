@@ -1,6 +1,6 @@
-import {useEffect} from "react";
-import {io} from "socket.io-client";
-import {useQueryClient} from "@tanstack/react-query";
+import { useEffect } from "react";
+import { io } from "socket.io-client";
+import { useQueryClient } from "@tanstack/react-query";
 import { apiFetch } from "./utils/apiFetch.js";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom"
 import PostDetail from "./pages/PostDetail";
@@ -23,19 +23,22 @@ import PetCarePage from "./pages/docs/PetCarePage";
 
 
 function App() {
- const location = useLocation();
-  const { data: authUser, isLoading } = useQuery({
+	const location = useLocation();
+	const { data: authUser, isLoading } = useQuery({
 		// we use queryKey to give a unique name to our query and refer to it later
 		queryKey: ["authUser"],
 		queryFn: async () => {
 			try {
 				const res = await apiFetch("/api/auth/me");
 				const data = await res.json();
-				if (!data || data.error) return null;
+				if (res.status === 401) return null;
+
 				if (!res.ok) {
-					throw new Error(data.error || "Something went wrong");
+					throw new Error(data?.error || "Something went wrong");
 				}
-				
+
+				if (!data || data.error) return null;
+
 				return data;
 			} catch (error) {
 				throw new Error(error);
@@ -44,9 +47,9 @@ function App() {
 		retry: false,
 	});
 
-	const qc=useQueryClient();
- useEffect(()=>{if(!authUser?._id||authUser.role==="admin")return;const s=io();const refresh=()=>{for(const key of ["chatUsers","chat","noticeCount","userProfile","authUser"])qc.invalidateQueries({queryKey:[key]});};for(const event of ["message:new","message:read","notification:new","notification:read"])s.on(event,refresh);s.on("post:changed",()=>qc.invalidateQueries());s.on("connect",refresh);s.on("account:locked",()=>{qc.setQueryData(["authUser"],null);qc.invalidateQueries({queryKey:["authUser"]});});return()=>s.disconnect()},[authUser?._id,authUser?.role,qc]);
- if (isLoading) {
+	const qc = useQueryClient();
+	useEffect(() => { if (!authUser?._id || authUser.role === "admin") return; const s = io(); const refresh = () => { for (const key of ["chatUsers", "chat", "noticeCount", "userProfile", "authUser"]) qc.invalidateQueries({ queryKey: [key] }); }; for (const event of ["message:new", "message:read", "notification:new", "notification:read"]) s.on(event, refresh); s.on("post:changed", () => qc.invalidateQueries()); s.on("connect", refresh); s.on("account:locked", () => { qc.setQueryData(["authUser"], null); qc.invalidateQueries({ queryKey: ["authUser"] }); }); return () => s.disconnect() }, [authUser?._id, authUser?.role, qc]);
+	if (isLoading) {
 		return (
 			<div className='h-screen flex justify-center items-center'>
 				<LoadingSpinner size='lg' />
@@ -54,21 +57,21 @@ function App() {
 		);
 	}
 
-  if(authUser?.role==='admin') return <div className="admin-shell"><Routes><Route path="/hub/admin" element={<Admin/>}/><Route path="*" element={<Navigate to="/hub/admin" replace/>}/></Routes><Toaster/></div>;
-  return (
+	if (authUser?.role === 'admin') return <div className="admin-shell"><Routes><Route path="/hub/admin" element={<Admin />} /><Route path="*" element={<Navigate to="/hub/admin" replace />} /></Routes><Toaster /></div>;
+	return (
 		<div className={authUser ? "app-shell flex max-w-7xl mx-auto" : "guest-shell"}>
 			{/* Common component, bc it's not wrapped with Routes */}
 			{authUser && <Sidebar />}
 			<Routes>
 				<Route path='/' element={authUser ? <HomePage /> : <Navigate to='/login' />} />
-				<Route path='/admin/login' element={!authUser ? <AdminLogin/> : <Navigate to='/'/>}/><Route path='/login' element={!authUser ? <LoginPage /> : <Navigate to='/' />} />
+				<Route path='/admin/login' element={!authUser ? <AdminLogin /> : <Navigate to='/' />} /><Route path='/login' element={!authUser ? <LoginPage /> : <Navigate to='/' />} />
 				<Route path='/signup' element={!authUser ? <SignUpPage /> : <Navigate to='/' />} />
-				<Route path='/posts/:id' element={authUser?<PostDetail/>:<Navigate to='/login'/>}/><Route path='/notifications' element={authUser ? <NotificationPage /> : <Navigate to='/login' />} />
+				<Route path='/posts/:id' element={authUser ? <PostDetail /> : <Navigate to='/login' />} /><Route path='/notifications' element={authUser ? <NotificationPage /> : <Navigate to='/login' />} />
 				<Route path='/profile/:username' element={authUser ? <ProfilePage /> : <Navigate to='/login' />} />
 				<Route path="/pet-management" element={authUser ? <PetManagementPage /> : <Navigate to="/login" />} />
 				<Route path="/pets" element={<Navigate to="/pet-management" />} />
-                <Route path="/hub/:section" element={authUser ? <Hub /> : <Navigate to="/login" />} />
-				<Route path="/chat" element={authUser ? <ChatPage /> : <Navigate to="/login" />} /> 
+				<Route path="/hub/:section" element={authUser ? <Hub /> : <Navigate to="/login" />} />
+				<Route path="/chat" element={authUser ? <ChatPage /> : <Navigate to="/login" />} />
 				<Route path="/pet-care" element={authUser ? <PetCarePage /> : <Navigate to="/login" />} /> {/* Thêm route PetCarePage */}
 
 

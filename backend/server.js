@@ -37,7 +37,12 @@ const PORT = process.env.PORT || 5000
 
 app.disable("x-powered-by");
 app.use(helmet());
-app.use("/api/auth", rateLimit({windowMs: 15*60*1000, limit: 100, message: {error:"Too many requests"}}));
+app.use("/api/auth", rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 100,
+    skip: (req) => req.method === "GET" && req.path === "/me",
+    message: { error: "Too many requests" }
+}));
 app.use(express.json({ limit: "5mb" }));
 app.use(express.urlencoded({extended: true}))
 
