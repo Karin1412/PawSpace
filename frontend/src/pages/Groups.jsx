@@ -1,3 +1,4 @@
+import PageHeader from "../components/common/PageHeader";
 import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { api } from "./Hub";
@@ -41,11 +42,12 @@ export default function Groups() {
   }
   return (
     <main className="hub">
-      <header className="hero">
-        <h1>{group?.name || "Cộng đồng"}</h1>
-        <p>{group?.description || "Kết nối những người yêu thú cưng."}</p>
+      <PageHeader
+        title={group?.name || "Cộng đồng"}
+        description={group?.description || "Kết nối những người yêu thú cưng."}
+      >
         {group && <small>{group.members.length} thành viên</small>}
-      </header>
+      </PageHeader>
       {group && member(group) ? (
         <>
           <div className="paw-card group-toolbar">

@@ -1,3 +1,4 @@
+import PageHeader from "../../components/common/PageHeader";
 import { useState } from "react";
 import Posts from "../../components/common/Posts";
 import CreatePost from "./CreatePost";
@@ -5,11 +6,10 @@ export default function HomePage() {
   const [feedType, setFeedType] = useState("forYou");
   return (
     <main className="feed-page">
-      <header className="hero">
-        <small>🐾 NHÀ CỦA NHỮNG NGƯỜI YÊU THÚ CƯNG</small>
-        <h1>Hôm nay có gì đáng yêu?</h1>
-        <p>Chia sẻ một khoảnh khắc cùng người bạn nhỏ của bạn.</p>
-      </header>
+      <PageHeader
+        title="Hôm nay có gì đáng yêu?"
+        description="Chia sẻ một khoảnh khắc cùng người bạn nhỏ của bạn."
+      />
       <div className="feed-tabs flex" role="tablist">
         <button
           role="tab"

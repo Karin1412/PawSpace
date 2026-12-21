@@ -81,11 +81,19 @@ function Panel({ section }) {
   };
   return (
     <main className="hub">
-      <header className="hero">
-        <small>PAWSPACE / {section.toUpperCase()}</small>
-        <h1>{titles[section]}</h1>
-        <p>Không gian dành cho bạn và những người bạn bốn chân.</p>
-      </header>
+      <PageHeader
+        title={titles[section]}
+        description={
+          {
+            search:
+              "Tìm kiếm bài viết và kết nối với những người yêu thú cưng.",
+            bookmarks: "Lưu giữ những bài viết yêu thích của bạn.",
+            reminders:
+              "Theo dõi lịch trình chăm sóc sức khỏe thú cưng của bạn.",
+            ai: "Trợ lý thông minh đồng hành cùng bạn trong việc chăm sóc thú cưng.",
+          }[section]
+        }
+      />
       {["search", "groups", "reminders", "ai"].includes(section) && (
         <form
           className="paw-card"

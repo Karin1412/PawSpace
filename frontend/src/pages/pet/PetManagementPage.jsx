@@ -1,3 +1,4 @@
+import PageHeader from "../../components/common/PageHeader";
 import { useState, useEffect } from "react";
 import { apiFetch } from "../../utils/apiFetch.js";
 import PetList from "../../components/pets/PetList";
@@ -39,7 +40,11 @@ const PetManagementPage = () => {
   };
 
   return (
-    <div className="flex-[4_4_0] mr-auto border-r border-gray-700 min-h-screen">
+    <div className="hub min-h-screen">
+      <PageHeader
+        title="Quản lý thú cưng"
+        description="Lưu giữ và quản lý thông tin những người bạn bốn chân."
+      />
       {/* Header */}
       <div className="flex w-full border-b border-gray-600">
         <div

@@ -1,3 +1,4 @@
+import PageHeader from "../../components/common/PageHeader";
 import { apiFetch } from "../../utils/apiFetch.js";
 import { useEffect, useState } from "react";
 import { io } from "socket.io-client";
@@ -60,20 +61,23 @@ export default function NotificationPage() {
     }
   }
   return (
-    <main className="flex-[4_4_0] min-h-screen">
-      <header className="flex justify-between items-center p-4 border-b">
-        <strong>Thông báo</strong>
-        <details className="notice-menu">
-          <summary aria-label="Cài đặt thông báo">⚙</summary>
-          <button
-            onClick={() => {
-              if (confirm("Xóa tất cả thông báo?")) clear.mutate();
-            }}
-          >
-            Xóa tất cả thông báo
-          </button>
-        </details>
-      </header>
+    <main className="hub min-h-screen">
+      <PageHeader
+        title="Thông báo"
+        description="Cập nhật những tương tác và hoạt động mới nhất."
+        actions={
+          <details className="notice-menu">
+            <summary aria-label="Cài đặt thông báo">⚙</summary>
+            <button
+              onClick={() => {
+                if (confirm("Xóa tất cả thông báo?")) clear.mutate();
+              }}
+            >
+              Xóa tất cả thông báo
+            </button>
+          </details>
+        }
+      />
       {q.isLoading && <p className="p-4">Đang tải…</p>}
       {q.isError && <p className="p-4">Không thể tải thông báo</p>}
       {q.data?.length === 0 && <p className="p-4">Chưa có thông báo</p>}

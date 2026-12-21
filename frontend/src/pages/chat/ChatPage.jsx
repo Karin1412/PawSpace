@@ -1,3 +1,4 @@
+import PageHeader from "../../components/common/PageHeader";
 import { useSearchParams } from "react-router-dom";
 import { relativeTime } from "../../utils/relativeTime";
 import { useState, useEffect, useRef } from "react";
@@ -103,10 +104,10 @@ export default function ChatPage() {
   }
   return (
     <main className="hub">
-      <header className="chat-title">
-        <h1>Tin nhắn</h1>
-        <p>Kết nối với những người bạn yêu thú cưng</p>
-      </header>
+      <PageHeader
+        title="Tin nhắn"
+        description="Trò chuyện và kết nối với những người bạn yêu thú cưng."
+      />
       <section className={"chat-layout " + (selected ? "has-peer" : "")}>
         <aside className="chat-list">
           <h2>Cuộc trò chuyện</h2>

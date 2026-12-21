@@ -1,3 +1,4 @@
+import PageHeader from "../components/common/PageHeader";
 import { io } from "socket.io-client";
 import { useEffect, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
@@ -41,22 +42,22 @@ export default function Admin() {
     JSON.stringify(x).toLowerCase().includes(q.toLowerCase());
   return (
     <main className="hub">
-      <header className="hero admin-hero">
-        <div>
-          <h1>Trung tâm quản trị</h1>
-          <p>Quản lý cộng đồng PawSpace</p>
-        </div>
-        <button
-          className="outline-paw"
-          onClick={async () => {
-            await apiFetch("/api/auth/logout", { method: "POST" });
-            qc.clear();
-            location.assign("/admin/login");
-          }}
-        >
-          Đăng xuất
-        </button>
-      </header>
+      <PageHeader
+        title="Trung tâm quản trị"
+        description="Quản lý cộng đồng PawSpace"
+        actions={
+          <button
+            className="outline-paw"
+            onClick={async () => {
+              await apiFetch("/api/auth/logout", { method: "POST" });
+              qc.clear();
+              location.assign("/admin/login");
+            }}
+          >
+            Đăng xuất
+          </button>
+        }
+      />
       <div className="admin-stats">
         {[
           ["Người dùng", data.users.length],

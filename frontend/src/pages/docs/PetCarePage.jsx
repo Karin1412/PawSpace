@@ -1,3 +1,4 @@
+import PageHeader from "../../components/common/PageHeader";
 import { useState } from "react";
 const articles = [
   [
@@ -38,10 +39,10 @@ export default function PetCarePage() {
   const [a, setA] = useState(null);
   return (
     <main className="hub">
-      <header className="hero">
-        <h1>Kiến thức chăm sóc</h1>
-        <p>Thông tin nhập môn, không thay thế tư vấn thú y.</p>
-      </header>
+      <PageHeader
+        title="Kiến thức chăm sóc"
+        description="Thông tin nhập môn, không thay thế tư vấn thú y."
+      />
       {a ? (
         <article className="paw-card knowledge-detail">
           <button onClick={() => setA(null)}>← Quay lại</button>
