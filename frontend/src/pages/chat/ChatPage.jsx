@@ -150,7 +150,7 @@ export default function ChatPage() {
                   </strong>
                   <small>
                     {presence[u._id]?.online && connected
-                      ? "🟢 Đang hoạt động"
+                      ? " Đang hoạt động"
                       : "@" + u.username}
                   </small>
                 </span>
@@ -171,7 +171,7 @@ export default function ChatPage() {
                     {!connected
                       ? "Không rõ trạng thái"
                       : presence[peer]?.online
-                        ? "🟢 Đang hoạt động"
+                        ? " Đang hoạt động"
                         : relativeTime(
                             presence[peer]?.lastSeen || selected.lastSeen,
                             now,
