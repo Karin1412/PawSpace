@@ -261,14 +261,14 @@ function Panel({ section }) {
                 ) : (
                   <p>Bài viết không còn tồn tại</p>
                 )}
-                <button
+                {/* <button
                   onClick={() =>
                     run(path + "/" + (item.post?._id || item.post), "DELETE")
                   }
                   disabled={!item.post}
                 >
                   Bỏ lưu
-                </button>
+                </button> */}
               </>
             )}
           </article>
