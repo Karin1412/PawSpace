@@ -1,0 +1,345 @@
+[
+  {
+    "id": "welcome",
+    "title": "Chào hỏi",
+    "documents": [],
+    "phrases": [
+      "chào",
+      "xin chào",
+      "hello",
+      "hi",
+      "chào paw ai",
+      "chào bạn",
+      "chào trợ lý",
+      "hey",
+      "chào buổi sáng",
+      "xin chào pawspace",
+      "alo",
+      "chào bot"
+    ]
+  },
+  {
+    "id": "thanks",
+    "title": "Cảm ơn",
+    "documents": [],
+    "phrases": [
+      "cảm ơn",
+      "thanks",
+      "thank you",
+      "cảm ơn bạn",
+      "cảm ơn paw ai",
+      "cảm ơn nhiều",
+      "tks",
+      "cám ơn nha",
+      "hữu ích quá cảm ơn",
+      "cảm ơn nhé",
+      "đa tạ"
+    ]
+  },
+  {
+    "id": "dog_nutrition",
+    "title": "Dinh dưỡng chó",
+    "documents": ["dog-food", "dog-water"],
+    "phrases": [
+      "chó con ăn gì",
+      "nên cho cún con ăn thức ăn nào",
+      "chọn đồ ăn cho chó nhỏ",
+      "dinh dưỡng cho cún",
+      "thức ăn dành cho chó con",
+      "cho chó ăn gì",
+      "hạt cho chó con chọn sao",
+      "chó giống lớn ăn loại thức ăn gì",
+      "chế độ ăn cho chó nhỏ",
+      "thực phẩm phù hợp với chó",
+      "cún con cần thức ăn gì",
+      "mua đồ ăn cho chó"
+    ]
+  },
+  {
+    "id": "dog_water",
+    "title": "Nước uống cho chó",
+    "documents": ["dog-water"],
+    "phrases": [
+      "chó uống nước gì",
+      "nước uống cho chó",
+      "cún cần nước sạch không",
+      "rửa bát nước của chó",
+      "thay nước cho chó bao lâu",
+      "chó có cần uống nước sạch",
+      "bát nước cún",
+      "vệ sinh bát uống của chó",
+      "cún cần uống nước",
+      "cho chó uống nước",
+      "chuẩn bị nước uống cho chó",
+      "chó bị bẩn bát nước"
+    ]
+  },
+  {
+    "id": "cat_nutrition",
+    "title": "Dinh dưỡng mèo",
+    "documents": ["cat-food"],
+    "phrases": [
+      "mèo con ăn gì",
+      "dinh dưỡng cho mèo",
+      "chọn thức ăn cho mèo nhỏ",
+      "mèo cần taurine không",
+      "mèo ăn loại thức ăn nào",
+      "thức ăn dành cho mèo con",
+      "mèo lớn ăn gì",
+      "cho mèo uống nước sạch không",
+      "mua đồ ăn cho mèo",
+      "mèo cần chất gì trong thức ăn",
+      "chọn hạt cho mèo",
+      "kitten ăn gì"
+    ]
+  },
+  {
+    "id": "cat_litter",
+    "title": "Vệ sinh khay cát",
+    "documents": ["cat-litter", "cat-litter-count"],
+    "phrases": [
+      "mèo cần khay cát thế nào",
+      "khay cát mèo để đâu",
+      "dọn khay vệ sinh mèo",
+      "vệ sinh cát mèo mỗi ngày",
+      "mèo dùng khay vệ sinh",
+      "chỗ đặt khay cát cho mèo",
+      "nuôi nhiều mèo cần bao nhiêu khay cát",
+      "hai mèo mấy khay cát",
+      "khay vệ sinh cho mèo",
+      "dọn phân trong khay cát mèo",
+      "khay cát có cần dọn không",
+      "mèo đi vệ sinh ở đâu"
+    ]
+  },
+  {
+    "id": "dog_grooming",
+    "title": "Chăm sóc lông chó",
+    "documents": ["dog-groom"],
+    "phrases": [
+      "tắm chó như thế nào",
+      "chải lông chó",
+      "cún có nên chải lông",
+      "vệ sinh bộ lông chó",
+      "tắm cho chó con",
+      "cách chăm sóc lông chó",
+      "lông chó bị rối",
+      "chó rụng lông chải sao",
+      "cún tắm thế nào",
+      "chó cần chải lông không",
+      "làm sạch lông cho chó",
+      "chăm sóc bộ lông cún"
+    ]
+  },
+  {
+    "id": "cat_grooming",
+    "title": "Chăm sóc lông mèo",
+    "documents": ["cat-groom"],
+    "phrases": [
+      "chải lông mèo",
+      "tắm cho mèo",
+      "mèo có cần tắm thường xuyên không",
+      "lông mèo rụng chải sao",
+      "chăm sóc bộ lông mèo",
+      "vệ sinh lông mèo",
+      "mèo có búi lông",
+      "chải mèo con",
+      "mèo cần chải lông không",
+      "tắm mèo như thế nào",
+      "giữ lông mèo sạch",
+      "chải lông cho kitten"
+    ]
+  },
+  {
+    "id": "dog_exercise",
+    "title": "Vận động chó",
+    "documents": ["dog-exercise"],
+    "phrases": [
+      "chó cần đi dạo không",
+      "cho chó vận động",
+      "cún chơi gì",
+      "chó tập thể dục như thế nào",
+      "dắt chó đi dạo",
+      "chơi với cún",
+      "hoạt động phù hợp cho chó",
+      "chó cần vận động bao lâu",
+      "cho cún vui chơi",
+      "chó buồn chán làm gì",
+      "vận động cho chó con",
+      "nên cho chó chơi ở đâu"
+    ]
+  },
+  {
+    "id": "dog_home",
+    "title": "Nơi ở cho chó",
+    "documents": ["dog-rest"],
+    "phrases": [
+      "chuồng chó nên bố trí sao",
+      "chỗ ngủ cho chó",
+      "cún ngủ ở đâu",
+      "làm chỗ nghỉ ngơi cho chó",
+      "chuẩn bị giường nằm cho chó",
+      "giữ chỗ ngủ cún sạch",
+      "nơi ở của chó",
+      "đệm nằm cho chó",
+      "chó ở ngoài trời cần gì",
+      "sắp xếp ổ nằm cho cún",
+      "môi trường sống cho chó",
+      "chỗ trú cho chó"
+    ]
+  },
+  {
+    "id": "cat_home",
+    "title": "Nơi ở cho mèo",
+    "documents": ["cat-rest"],
+    "phrases": [
+      "nơi ở cho mèo",
+      "mèo ngủ ở đâu",
+      "chuẩn bị chỗ ngủ mèo",
+      "giường nằm cho mèo",
+      "môi trường sống mèo",
+      "mèo nuôi trong nhà",
+      "chỗ nghỉ ngơi cho mèo",
+      "ổ nằm cho mèo",
+      "sắp xếp không gian sống cho mèo",
+      "làm chỗ nằm mèo sạch",
+      "mèo nên ngủ chỗ nào",
+      "đệm ngủ của mèo"
+    ]
+  },
+  {
+    "id": "vaccination",
+    "title": "Tiêm phòng và phòng bệnh",
+    "documents": ["prevention", "cat-vaccine"],
+    "phrases": [
+      "tiêm phòng cho chó",
+      "mèo cần tiêm vaccine gì",
+      "lịch tiêm phòng thú cưng",
+      "vắc xin cho cún",
+      "tiêm chủng cho mèo",
+      "chó cần tiêm ngừa không",
+      "tẩy giun cho chó theo lịch nào",
+      "phòng ve bọ chét thú cưng",
+      "khám phòng bệnh thú cưng",
+      "lịch tiêm vaccine",
+      "mèo tiêm phòng",
+      "tiêm phòng cho pet"
+    ]
+  },
+  {
+    "id": "hygiene",
+    "title": "Vệ sinh môi trường",
+    "documents": ["hygiene-hands", "hygiene-supplies"],
+    "phrases": [
+      "rửa tay sau khi chơi với thú cưng",
+      "vệ sinh vật dụng thú cưng",
+      "dọn phân chó mèo",
+      "làm sạch đồ dùng của pet",
+      "rửa tay sau khi dọn phân thú cưng",
+      "khử khuẩn đồ dùng thú cưng",
+      "vệ sinh bát ăn thú cưng",
+      "vệ sinh chuồng thú cưng",
+      "cần rửa tay sau khi cho thú cưng ăn",
+      "rửa đồ chơi của chó mèo",
+      "dọn sạch đồ vật nuôi",
+      "vệ sinh dụng cụ chăm sóc thú cưng"
+    ]
+  },
+  {
+    "id": "dental",
+    "title": "Chăm sóc răng miệng",
+    "documents": ["dentistry"],
+    "phrases": [
+      "đánh răng cho chó",
+      "mèo cần đánh răng không",
+      "chăm sóc răng miệng thú cưng",
+      "vệ sinh răng chó mèo",
+      "mảng bám răng chó",
+      "chải răng mèo",
+      "cao răng thú cưng",
+      "đánh răng cho cún",
+      "chăm răng mèo con",
+      "chải răng thú cưng",
+      "mèo cần chăm sóc răng miệng",
+      "răng thú cưng cần vệ sinh không"
+    ]
+  },
+  {
+    "id": "adoption",
+    "title": "Nhận nuôi thú cưng",
+    "documents": ["adopt-plan", "cat-adopt"],
+    "phrases": [
+      "mới nhận nuôi mèo cần chuẩn bị gì",
+      "chuẩn bị trước khi nuôi thú cưng",
+      "nhận nuôi chó cần cân nhắc gì",
+      "đón mèo mới về nhà",
+      "mới nuôi mèo con",
+      "chuẩn bị khi mới nuôi chó",
+      "muốn nhận nuôi thú cưng",
+      "trước khi nhận mèo",
+      "đón thú cưng mới",
+      "chi phí và thời gian nuôi thú cưng",
+      "cần gì trước khi nhận nuôi mèo",
+      "lập kế hoạch nuôi thú cưng"
+    ]
+  },
+  {
+    "id": "lost_pet",
+    "title": "Nhận diện thú cưng thất lạc",
+    "documents": ["dog-ident"],
+    "phrases": [
+      "chó bị lạc tìm sao",
+      "cún đi lạc",
+      "thẻ tên cho chó",
+      "microchip chó",
+      "nhận diện chó thất lạc",
+      "chó mất tích",
+      "gắn thẻ tên cho chó",
+      "chó đi lạc cần làm gì",
+      "vòng cổ có tên cho cún",
+      "chuẩn bị thông tin nhận diện chó",
+      "làm sao tìm lại chó đi lạc",
+      "chó thất lạc"
+    ]
+  },
+  {
+    "id": "vet",
+    "title": "Khám thú y định kỳ",
+    "documents": ["dog-vet", "vet-consult"],
+    "phrases": [
+      "khám thú y định kỳ",
+      "đưa chó đi kiểm tra sức khỏe",
+      "mèo cần khám sức khỏe định kỳ không",
+      "khám sức khỏe cho pet",
+      "chó cần khám thú y không",
+      "bác sĩ thú y tư vấn chăm sóc",
+      "kiểm tra sức khỏe định kỳ cho mèo",
+      "cho thú cưng đi khám",
+      "cún cần kiểm tra sức khỏe",
+      "khám tổng quát thú cưng",
+      "thú y chăm sóc định kỳ",
+      "đi thú y kiểm tra chó"
+    ]
+  },
+  {
+    "id": "fallback",
+    "title": "Ngoài phạm vi",
+    "documents": [],
+    "phrases": [
+      "sửa lỗi mongodb",
+      "viết code react",
+      "hôm nay thời tiết thế nào",
+      "làm bài tập toán",
+      "bóng đá hôm nay",
+      "mua laptop",
+      "cài windows",
+      "bạn có làm thơ không",
+      "giải phương trình",
+      "đọc tin tức",
+      "cách nấu cơm",
+      "hỏi đường đi",
+      "làm bài văn",
+      "giá điện thoại"
+    ]
+  }
+]

@@ -1,0 +1,418 @@
+[
+  {
+    "question": "chào chatbot",
+    "expected": "welcome"
+  },
+  {
+    "question": "hello paw",
+    "expected": "welcome"
+  },
+  {
+    "question": "xin chào trợ lý ơi",
+    "expected": "welcome"
+  },
+  {
+    "question": "thank you paw",
+    "expected": "thanks"
+  },
+  {
+    "question": "mình cảm ơn nhé",
+    "expected": "thanks"
+  },
+  {
+    "question": "cám ơn trợ lý",
+    "expected": "thanks"
+  },
+  {
+    "question": "cún mới nuôi nên chọn thức ăn thế nào",
+    "expected": "dog_nutrition"
+  },
+  {
+    "question": "chó nhỏ cần loại hạt nào",
+    "expected": "dog_nutrition"
+  },
+  {
+    "question": "dinh dưỡng cho puppy",
+    "expected": "dog_nutrition"
+  },
+  {
+    "question": "bát nước của cún có cần rửa không",
+    "expected": "dog_water"
+  },
+  {
+    "question": "chó cần nước sạch mỗi ngày không",
+    "expected": "dog_water"
+  },
+  {
+    "question": "giữ nước uống của chó sạch",
+    "expected": "dog_water"
+  },
+  {
+    "question": "mèo mới lớn nên chọn thức ăn thế nào",
+    "expected": "cat_nutrition"
+  },
+  {
+    "question": "thực phẩm phù hợp tuổi của mèo",
+    "expected": "cat_nutrition"
+  },
+  {
+    "question": "mèo có cần taurine trong thức ăn",
+    "expected": "cat_nutrition"
+  },
+  {
+    "question": "có ba mèo thì chuẩn bị khay cát thế nào",
+    "expected": "cat_litter"
+  },
+  {
+    "question": "đặt khay cát mèo ở chỗ nào",
+    "expected": "cat_litter"
+  },
+  {
+    "question": "làm sạch khay vệ sinh cho mèo",
+    "expected": "cat_litter"
+  },
+  {
+    "question": "nên chải lông cho cún như thế nào",
+    "expected": "dog_grooming"
+  },
+  {
+    "question": "tắm rửa bộ lông của chó",
+    "expected": "dog_grooming"
+  },
+  {
+    "question": "cách giữ lông chó sạch",
+    "expected": "dog_grooming"
+  },
+  {
+    "question": "mèo cần được chải lông không",
+    "expected": "cat_grooming"
+  },
+  {
+    "question": "chăm lông mèo nhỏ",
+    "expected": "cat_grooming"
+  },
+  {
+    "question": "tắm rửa cho mèo có cần thường xuyên",
+    "expected": "cat_grooming"
+  },
+  {
+    "question": "chó có cần được đi dạo hàng ngày",
+    "expected": "dog_exercise"
+  },
+  {
+    "question": "hoạt động vui chơi cho cún",
+    "expected": "dog_exercise"
+  },
+  {
+    "question": "cún con vận động thế nào",
+    "expected": "dog_exercise"
+  },
+  {
+    "question": "chuẩn bị góc nghỉ ngơi cho cún",
+    "expected": "dog_home"
+  },
+  {
+    "question": "chó cần ổ ngủ thế nào",
+    "expected": "dog_home"
+  },
+  {
+    "question": "chỗ nằm ngoài trời của chó",
+    "expected": "dog_home"
+  },
+  {
+    "question": "góc ngủ cho mèo con chuẩn bị sao",
+    "expected": "cat_home"
+  },
+  {
+    "question": "nơi nghỉ của mèo cần gì",
+    "expected": "cat_home"
+  },
+  {
+    "question": "mèo nên có chỗ ngủ riêng không",
+    "expected": "cat_home"
+  },
+  {
+    "question": "tiêm ngừa cho mèo mới nuôi",
+    "expected": "vaccination"
+  },
+  {
+    "question": "phòng ký sinh trùng cho vật nuôi",
+    "expected": "vaccination"
+  },
+  {
+    "question": "chó nên tiêm vaccine khi nào",
+    "expected": "vaccination"
+  },
+  {
+    "question": "vệ sinh đồ dùng của vật nuôi thế nào",
+    "expected": "hygiene"
+  },
+  {
+    "question": "rửa tay sau khi chăm mèo chó",
+    "expected": "hygiene"
+  },
+  {
+    "question": "làm sạch dụng cụ cho pet",
+    "expected": "hygiene"
+  },
+  {
+    "question": "có nên đánh răng cho pet",
+    "expected": "dental"
+  },
+  {
+    "question": "chăm sóc nha khoa cho chó mèo",
+    "expected": "dental"
+  },
+  {
+    "question": "cún có cần chải răng",
+    "expected": "dental"
+  },
+  {
+    "question": "muốn đón mèo mới thì sắm gì",
+    "expected": "adoption"
+  },
+  {
+    "question": "trước khi nhận nuôi một chú chó cần nghĩ gì",
+    "expected": "adoption"
+  },
+  {
+    "question": "mới bắt đầu nuôi thú cưng nên chuẩn bị",
+    "expected": "adoption"
+  },
+  {
+    "question": "cún thất lạc thì tìm thế nào",
+    "expected": "lost_pet"
+  },
+  {
+    "question": "gắn vi mạch nhận diện cho chó",
+    "expected": "lost_pet"
+  },
+  {
+    "question": "thẻ nhận dạng chó có tác dụng gì",
+    "expected": "lost_pet"
+  },
+  {
+    "question": "nên kiểm tra sức khỏe thú cưng định kỳ không",
+    "expected": "vet"
+  },
+  {
+    "question": "đưa cún khám tổng quát",
+    "expected": "vet"
+  },
+  {
+    "question": "mèo có cần gặp bác sĩ thú y thường xuyên",
+    "expected": "vet"
+  },
+  {
+    "question": "cách sửa lỗi npm",
+    "expected": "fallback"
+  },
+  {
+    "question": "tìm quán ăn ngon",
+    "expected": "fallback"
+  },
+  {
+    "question": "tôi cần giải bài toán",
+    "expected": "fallback"
+  },
+  {
+    "question": "cho mình vài mẹo chăm chó các kiểu",
+    "expected": "dog_care_tips"
+  },
+  {
+    "question": "cún nhà mình cần chăm sóc hằng ngày ra sao",
+    "expected": "dog_care_tips"
+  },
+  {
+    "question": "chỉ mình vài mẹo nuôi mèo",
+    "expected": "cat_care_tips"
+  },
+  {
+    "question": "mỗi ngày cần làm gì để chăm mèo",
+    "expected": "cat_care_tips"
+  },
+  {
+    "question": "hướng dẫn chăm sóc vật nuôi mỗi ngày",
+    "expected": "pet_care_tips"
+  },
+  {
+    "question": "xin vài bí quyết chăm thú cưng",
+    "expected": "pet_care_tips"
+  },
+  {
+    "question": "cún hay tè ra sàn làm sao tập đúng chỗ",
+    "expected": "dog_toilet"
+  },
+  {
+    "question": "làm sao dạy chó con không ị trong nhà",
+    "expected": "dog_toilet"
+  },
+  {
+    "question": "cún cứ gặp dép là nhai",
+    "expected": "dog_chewing"
+  },
+  {
+    "question": "chó nhà mình gặm hết đồ đạc",
+    "expected": "dog_chewing"
+  },
+  {
+    "question": "làm sao tập lệnh nằm cho cún",
+    "expected": "dog_training"
+  },
+  {
+    "question": "mình muốn huấn luyện cún nghe hiệu lệnh đơn giản",
+    "expected": "dog_training"
+  },
+  {
+    "question": "đi bộ với cún mà dây luôn căng",
+    "expected": "dog_leash"
+  },
+  {
+    "question": "chó cứ kéo mình về phía trước lúc dắt",
+    "expected": "dog_leash"
+  },
+  {
+    "question": "làm thế nào để cún chạy lại khi mình gọi",
+    "expected": "dog_recall"
+  },
+  {
+    "question": "gọi tên chó mà nó chẳng đến",
+    "expected": "dog_recall"
+  },
+  {
+    "question": "mình đi học cún không chịu ở nhà một mình",
+    "expected": "dog_alone"
+  },
+  {
+    "question": "chó căng thẳng mỗi lúc cả nhà ra ngoài",
+    "expected": "dog_alone"
+  },
+  {
+    "question": "bé cún cứ có người đi ngang lại sủa",
+    "expected": "dog_barking"
+  },
+  {
+    "question": "làm gì để chó không sủa ầm ĩ",
+    "expected": "dog_barking"
+  },
+  {
+    "question": "mỗi lần trời giông cún lại trốn",
+    "expected": "dog_noise"
+  },
+  {
+    "question": "làm sao giúp chó khi nghe pháo hoa",
+    "expected": "dog_noise"
+  },
+  {
+    "question": "đi xa bằng ô tô cùng chó cần chuẩn bị gì",
+    "expected": "dog_travel"
+  },
+  {
+    "question": "cún chưa quen ngồi xe hơi",
+    "expected": "dog_travel"
+  },
+  {
+    "question": "cún con chơi món đồ nào an toàn",
+    "expected": "dog_toys"
+  },
+  {
+    "question": "nên chọn loại đồ chơi gì cho chó",
+    "expected": "dog_toys"
+  },
+  {
+    "question": "trời mưa không dắt chó ra ngoài thì chơi gì",
+    "expected": "dog_indoor_games"
+  },
+  {
+    "question": "gợi ý game trong phòng cho cún",
+    "expected": "dog_indoor_games"
+  },
+  {
+    "question": "ở nhà chơi trò nào cùng mèo",
+    "expected": "cat_play"
+  },
+  {
+    "question": "làm gì cho mèo đỡ chán",
+    "expected": "cat_play"
+  },
+  {
+    "question": "mèo cứ cào rách ghế nhà mình",
+    "expected": "cat_scratching"
+  },
+  {
+    "question": "hướng dẫn cho mèo quen cây cào",
+    "expected": "cat_scratching"
+  },
+  {
+    "question": "mới đón bé mèo về mà nó cứ trốn",
+    "expected": "cat_settle"
+  },
+  {
+    "question": "làm sao để mèo thích nghi khi đổi nhà",
+    "expected": "cat_settle"
+  },
+  {
+    "question": "đã có mèo rồi giờ đón thêm một bé làm quen sao",
+    "expected": "cat_introduction"
+  },
+  {
+    "question": "hai bé mèo mới gặp nhau cần làm gì",
+    "expected": "cat_introduction"
+  },
+  {
+    "question": "nhà có cún giờ đón mèo cần giới thiệu sao",
+    "expected": "dog_cat_introduction"
+  },
+  {
+    "question": "giúp hai loài chó mèo quen nhau",
+    "expected": "dog_cat_introduction"
+  },
+  {
+    "question": "nhà có bạn tới chơi mèo chạy trốn",
+    "expected": "cat_visitors"
+  },
+  {
+    "question": "có cách giúp mèo bình tĩnh trước khách lạ không",
+    "expected": "cat_visitors"
+  },
+  {
+    "question": "đưa mèo đi khám bằng ô tô cần lồng thế nào",
+    "expected": "cat_travel"
+  },
+  {
+    "question": "mèo sợ chiếc carrier làm sao tập quen",
+    "expected": "cat_travel"
+  },
+  {
+    "question": "căn hộ nhỏ nuôi mèo cần bố trí sao",
+    "expected": "cat_indoor"
+  },
+  {
+    "question": "mèo indoor không ra ngoài cần lưu ý gì",
+    "expected": "cat_indoor"
+  },
+  {
+    "question": "mùa hè nắng gắt chăm cún ra sao",
+    "expected": "pet_hot_weather"
+  },
+  {
+    "question": "giữ mèo dễ chịu khi trời oi nóng",
+    "expected": "pet_hot_weather"
+  },
+  {
+    "question": "mình nên để bát nước uống mèo ở đâu",
+    "expected": "cat_water"
+  },
+  {
+    "question": "mèo thích nước chuyển động dùng gì",
+    "expected": "cat_water"
+  },
+  {
+    "question": "đồ chơi của cún có cần vệ sinh không",
+    "expected": "pet_toy_clean"
+  },
+  {
+    "question": "làm sạch toy mèo như thế nào",
+    "expected": "pet_toy_clean"
+  }
+]

@@ -1,3 +1,4 @@
+import PawAIPage from "./ai/PawAIPage";
 import PageHeader from "../components/common/PageHeader";
 import Groups from "./Groups";
 import Admin from "./Admin";
@@ -24,7 +25,9 @@ export async function api(path, method = "GET", body) {
 }
 export default function Hub() {
   const { section } = useParams();
-  return section === "admin" ? (
+  return section === "ai" ? (
+    <PawAIPage />
+  ) : section === "admin" ? (
     <Admin />
   ) : section === "groups" ? (
     <Groups />
@@ -261,14 +264,6 @@ function Panel({ section }) {
                 ) : (
                   <p>Bài viết không còn tồn tại</p>
                 )}
-                {/* <button
-                  onClick={() =>
-                    run(path + "/" + (item.post?._id || item.post), "DELETE")
-                  }
-                  disabled={!item.post}
-                >
-                  Bỏ lưu
-                </button> */}
               </>
             )}
           </article>

@@ -1,0 +1,218 @@
+[
+  {
+    "question": "chào chatbot",
+    "expected": "welcome"
+  },
+  {
+    "question": "hello paw",
+    "expected": "welcome"
+  },
+  {
+    "question": "xin chào trợ lý ơi",
+    "expected": "welcome"
+  },
+  {
+    "question": "thank you paw",
+    "expected": "thanks"
+  },
+  {
+    "question": "mình cảm ơn nhé",
+    "expected": "thanks"
+  },
+  {
+    "question": "cám ơn trợ lý",
+    "expected": "thanks"
+  },
+  {
+    "question": "cún mới nuôi nên chọn thức ăn thế nào",
+    "expected": "dog_nutrition"
+  },
+  {
+    "question": "chó nhỏ cần loại hạt nào",
+    "expected": "dog_nutrition"
+  },
+  {
+    "question": "dinh dưỡng cho puppy",
+    "expected": "dog_nutrition"
+  },
+  {
+    "question": "bát nước của cún có cần rửa không",
+    "expected": "dog_water"
+  },
+  {
+    "question": "chó cần nước sạch mỗi ngày không",
+    "expected": "dog_water"
+  },
+  {
+    "question": "giữ nước uống của chó sạch",
+    "expected": "dog_water"
+  },
+  {
+    "question": "mèo mới lớn nên chọn thức ăn thế nào",
+    "expected": "cat_nutrition"
+  },
+  {
+    "question": "thực phẩm phù hợp tuổi của mèo",
+    "expected": "cat_nutrition"
+  },
+  {
+    "question": "mèo có cần taurine trong thức ăn",
+    "expected": "cat_nutrition"
+  },
+  {
+    "question": "có ba mèo thì chuẩn bị khay cát thế nào",
+    "expected": "cat_litter"
+  },
+  {
+    "question": "đặt khay cát mèo ở chỗ nào",
+    "expected": "cat_litter"
+  },
+  {
+    "question": "làm sạch khay vệ sinh cho mèo",
+    "expected": "cat_litter"
+  },
+  {
+    "question": "nên chải lông cho cún như thế nào",
+    "expected": "dog_grooming"
+  },
+  {
+    "question": "tắm rửa bộ lông của chó",
+    "expected": "dog_grooming"
+  },
+  {
+    "question": "cách giữ lông chó sạch",
+    "expected": "dog_grooming"
+  },
+  {
+    "question": "mèo cần được chải lông không",
+    "expected": "cat_grooming"
+  },
+  {
+    "question": "chăm lông mèo nhỏ",
+    "expected": "cat_grooming"
+  },
+  {
+    "question": "tắm rửa cho mèo có cần thường xuyên",
+    "expected": "cat_grooming"
+  },
+  {
+    "question": "chó có cần được đi dạo hàng ngày",
+    "expected": "dog_exercise"
+  },
+  {
+    "question": "hoạt động vui chơi cho cún",
+    "expected": "dog_exercise"
+  },
+  {
+    "question": "cún con vận động thế nào",
+    "expected": "dog_exercise"
+  },
+  {
+    "question": "chuẩn bị góc nghỉ ngơi cho cún",
+    "expected": "dog_home"
+  },
+  {
+    "question": "chó cần ổ ngủ thế nào",
+    "expected": "dog_home"
+  },
+  {
+    "question": "chỗ nằm ngoài trời của chó",
+    "expected": "dog_home"
+  },
+  {
+    "question": "góc ngủ cho mèo con chuẩn bị sao",
+    "expected": "cat_home"
+  },
+  {
+    "question": "nơi nghỉ của mèo cần gì",
+    "expected": "cat_home"
+  },
+  {
+    "question": "mèo nên có chỗ ngủ riêng không",
+    "expected": "cat_home"
+  },
+  {
+    "question": "tiêm ngừa cho mèo mới nuôi",
+    "expected": "vaccination"
+  },
+  {
+    "question": "phòng ký sinh trùng cho vật nuôi",
+    "expected": "vaccination"
+  },
+  {
+    "question": "chó nên tiêm vaccine khi nào",
+    "expected": "vaccination"
+  },
+  {
+    "question": "vệ sinh đồ dùng của vật nuôi thế nào",
+    "expected": "hygiene"
+  },
+  {
+    "question": "rửa tay sau khi chăm mèo chó",
+    "expected": "hygiene"
+  },
+  {
+    "question": "làm sạch dụng cụ cho pet",
+    "expected": "hygiene"
+  },
+  {
+    "question": "có nên đánh răng cho pet",
+    "expected": "dental"
+  },
+  {
+    "question": "chăm sóc nha khoa cho chó mèo",
+    "expected": "dental"
+  },
+  {
+    "question": "cún có cần chải răng",
+    "expected": "dental"
+  },
+  {
+    "question": "muốn đón mèo mới thì sắm gì",
+    "expected": "adoption"
+  },
+  {
+    "question": "trước khi nhận nuôi một chú chó cần nghĩ gì",
+    "expected": "adoption"
+  },
+  {
+    "question": "mới bắt đầu nuôi thú cưng nên chuẩn bị",
+    "expected": "adoption"
+  },
+  {
+    "question": "cún thất lạc thì tìm thế nào",
+    "expected": "lost_pet"
+  },
+  {
+    "question": "gắn vi mạch nhận diện cho chó",
+    "expected": "lost_pet"
+  },
+  {
+    "question": "thẻ nhận dạng chó có tác dụng gì",
+    "expected": "lost_pet"
+  },
+  {
+    "question": "nên kiểm tra sức khỏe thú cưng định kỳ không",
+    "expected": "vet"
+  },
+  {
+    "question": "đưa cún khám tổng quát",
+    "expected": "vet"
+  },
+  {
+    "question": "mèo có cần gặp bác sĩ thú y thường xuyên",
+    "expected": "vet"
+  },
+  {
+    "question": "cách sửa lỗi npm",
+    "expected": "fallback"
+  },
+  {
+    "question": "tìm quán ăn ngon",
+    "expected": "fallback"
+  },
+  {
+    "question": "tôi cần giải bài toán",
+    "expected": "fallback"
+  }
+]

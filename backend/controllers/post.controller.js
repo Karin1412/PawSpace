@@ -1,3 +1,7 @@
+import {
+  createProfilePinHandler,
+  orderProfilePosts,
+} from "../lib/profilePin.js";
 import { visiblePosts } from "../lib/utils/privacy.js";
 import { storeImage } from "../lib/utils/image.js";
 import Notification from "../models/notification.model.js";
@@ -63,6 +67,10 @@ export const deletePost = async (req, res) => {
     }
 
     await Post.findByIdAndDelete(req.params.id);
+    await User.updateOne(
+      { _id: req.user._id, pinnedPost: req.params.id },
+      { $set: { pinnedPost: null } },
+    );
     await Post.db.model("Bookmark").deleteMany({ post: req.params.id });
     req.app.get("io")?.emit("post:changed");
 
@@ -273,6 +281,8 @@ export const getFollowingPosts = async (req, res) => {
   }
 };
 
+export const setProfilePin = createProfilePinHandler({ Post, User });
+
 export const getUserPosts = async (req, res) => {
   try {
     const { username } = req.params;
@@ -295,7 +305,7 @@ export const getUserPosts = async (req, res) => {
         select: "username fullName profileImg",
       });
 
-    res.status(200).json(posts);
+    res.status(200).json(orderProfilePosts(posts, user.pinnedPost));
   } catch (error) {
     console.log("Error in getUserPosts controller: ", error);
     res.status(500).json({ error: "Internal server error" });

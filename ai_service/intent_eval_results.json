@@ -1,0 +1,1548 @@
+{
+  "questions": 104,
+  "training_phrases": 1550,
+  "intents": 43,
+  "accuracy": 0.8846,
+  "macro_f1": 0.8919,
+  "macro_precision": 0.9507,
+  "macro_recall": 0.876,
+  "response_accuracy": 0.8846,
+  "legacy_54_accuracy": 0.9259,
+  "classification_report": {
+    "adoption": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "cat_care_tips": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "cat_grooming": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "cat_home": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "cat_indoor": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "cat_introduction": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "cat_litter": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "cat_nutrition": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "cat_play": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "cat_scratching": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "cat_settle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "cat_travel": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "cat_visitors": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "cat_water": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dental": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "dog_alone": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "dog_barking": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_care_tips": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_cat_introduction": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "dog_chewing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_exercise": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "dog_grooming": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "dog_home": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "dog_indoor_games": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_leash": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_noise": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "dog_nutrition": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "dog_recall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_toilet": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_toys": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_training": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_travel": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "dog_water": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "fallback": {
+      "precision": 0.21428571428571427,
+      "recall": 1.0,
+      "f1-score": 0.35294117647058826,
+      "support": 3.0
+    },
+    "hygiene": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "lost_pet": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "pet_care_tips": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "pet_hot_weather": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "pet_toy_clean": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "thanks": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "vaccination": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "vet": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "welcome": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 0.8846153846153846,
+    "macro avg": {
+      "precision": 0.9507198228128461,
+      "recall": 0.8759689922480619,
+      "f1-score": 0.8919288645690833,
+      "support": 104.0
+    },
+    "weighted avg": {
+      "precision": 0.9516941391941393,
+      "recall": 0.8846153846153846,
+      "f1-score": 0.8967194570135747,
+      "support": 104.0
+    }
+  },
+  "fallback_count": 14,
+  "incorrect_nonfallback": 1,
+  "mean_ms": 7.37,
+  "labels": [
+    "adoption",
+    "cat_care_tips",
+    "cat_grooming",
+    "cat_home",
+    "cat_indoor",
+    "cat_introduction",
+    "cat_litter",
+    "cat_nutrition",
+    "cat_play",
+    "cat_scratching",
+    "cat_settle",
+    "cat_travel",
+    "cat_visitors",
+    "cat_water",
+    "dental",
+    "dog_alone",
+    "dog_barking",
+    "dog_care_tips",
+    "dog_cat_introduction",
+    "dog_chewing",
+    "dog_exercise",
+    "dog_grooming",
+    "dog_home",
+    "dog_indoor_games",
+    "dog_leash",
+    "dog_noise",
+    "dog_nutrition",
+    "dog_recall",
+    "dog_toilet",
+    "dog_toys",
+    "dog_training",
+    "dog_travel",
+    "dog_water",
+    "fallback",
+    "hygiene",
+    "lost_pet",
+    "pet_care_tips",
+    "pet_hot_weather",
+    "pet_toy_clean",
+    "thanks",
+    "vaccination",
+    "vet",
+    "welcome"
+  ],
+  "confusion_matrix": [
+    [
+      3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0
+    ],
+    [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3
+    ]
+  ],
+  "details": [
+    {
+      "question": "chào chatbot",
+      "expected": "welcome",
+      "intent": "welcome",
+      "confidence": 0.9768,
+      "similarity": 0.8488,
+      "margin": 0.9743,
+      "response_intent": "welcome",
+      "ms": 8.72
+    },
+    {
+      "question": "hello paw",
+      "expected": "welcome",
+      "intent": "welcome",
+      "confidence": 0.8719,
+      "similarity": 0.7605,
+      "margin": 0.8508,
+      "response_intent": "welcome",
+      "ms": 5.97
+    },
+    {
+      "question": "xin chào trợ lý ơi",
+      "expected": "welcome",
+      "intent": "welcome",
+      "confidence": 0.9233,
+      "similarity": 0.8297,
+      "margin": 0.9152,
+      "response_intent": "welcome",
+      "ms": 5.55
+    },
+    {
+      "question": "thank you paw",
+      "expected": "thanks",
+      "intent": "thanks",
+      "confidence": 0.8774,
+      "similarity": 0.8585,
+      "margin": 0.859,
+      "response_intent": "thanks",
+      "ms": 6.94
+    },
+    {
+      "question": "mình cảm ơn nhé",
+      "expected": "thanks",
+      "intent": "thanks",
+      "confidence": 0.9152,
+      "similarity": 0.9738,
+      "margin": 0.9034,
+      "response_intent": "thanks",
+      "ms": 5.56
+    },
+    {
+      "question": "cám ơn trợ lý",
+      "expected": "thanks",
+      "intent": "thanks",
+      "confidence": 0.831,
+      "similarity": 0.6484,
+      "margin": 0.8087,
+      "response_intent": "thanks",
+      "ms": 5.38
+    },
+    {
+      "question": "cún mới nuôi nên chọn thức ăn thế nào",
+      "expected": "dog_nutrition",
+      "intent": "dog_nutrition",
+      "confidence": 0.3376,
+      "similarity": 0.5368,
+      "margin": 0.1511,
+      "response_intent": "dog_nutrition",
+      "ms": 8.62
+    },
+    {
+      "question": "chó nhỏ cần loại hạt nào",
+      "expected": "dog_nutrition",
+      "intent": "dog_nutrition",
+      "confidence": 0.2719,
+      "similarity": 0.3554,
+      "margin": 0.1675,
+      "response_intent": "dog_nutrition",
+      "ms": 6.22
+    },
+    {
+      "question": "dinh dưỡng cho puppy",
+      "expected": "dog_nutrition",
+      "intent": "dog_nutrition",
+      "confidence": 0.4193,
+      "similarity": 0.7109,
+      "margin": 0.3485,
+      "response_intent": "dog_nutrition",
+      "ms": 6.28
+    },
+    {
+      "question": "bát nước của cún có cần rửa không",
+      "expected": "dog_water",
+      "intent": "dog_water",
+      "confidence": 0.9565,
+      "similarity": 0.6704,
+      "margin": 0.9474,
+      "response_intent": "dog_water",
+      "ms": 5.91
+    },
+    {
+      "question": "chó cần nước sạch mỗi ngày không",
+      "expected": "dog_water",
+      "intent": "dog_water",
+      "confidence": 0.597,
+      "similarity": 0.6808,
+      "margin": 0.5608,
+      "response_intent": "dog_water",
+      "ms": 6.38
+    },
+    {
+      "question": "giữ nước uống của chó sạch",
+      "expected": "dog_water",
+      "intent": "dog_water",
+      "confidence": 0.9367,
+      "similarity": 0.5335,
+      "margin": 0.927,
+      "response_intent": "dog_water",
+      "ms": 5.15
+    },
+    {
+      "question": "mèo mới lớn nên chọn thức ăn thế nào",
+      "expected": "cat_nutrition",
+      "intent": "cat_nutrition",
+      "confidence": 0.7536,
+      "similarity": 0.5323,
+      "margin": 0.7023,
+      "response_intent": "cat_nutrition",
+      "ms": 5.07
+    },
+    {
+      "question": "thực phẩm phù hợp tuổi của mèo",
+      "expected": "cat_nutrition",
+      "intent": "fallback",
+      "confidence": 0.0542,
+      "similarity": 0.1678,
+      "margin": 0.0185,
+      "response_intent": "fallback",
+      "ms": 6.04
+    },
+    {
+      "question": "mèo có cần taurine trong thức ăn",
+      "expected": "cat_nutrition",
+      "intent": "cat_nutrition",
+      "confidence": 0.9813,
+      "similarity": 0.6095,
+      "margin": 0.9796,
+      "response_intent": "cat_nutrition",
+      "ms": 6.02
+    },
+    {
+      "question": "có ba mèo thì chuẩn bị khay cát thế nào",
+      "expected": "cat_litter",
+      "intent": "cat_litter",
+      "confidence": 0.9197,
+      "similarity": 0.7254,
+      "margin": 0.914,
+      "response_intent": "cat_litter",
+      "ms": 7.46
+    },
+    {
+      "question": "đặt khay cát mèo ở chỗ nào",
+      "expected": "cat_litter",
+      "intent": "cat_litter",
+      "confidence": 0.9795,
+      "similarity": 0.6882,
+      "margin": 0.9743,
+      "response_intent": "cat_litter",
+      "ms": 8.65
+    },
+    {
+      "question": "làm sạch khay vệ sinh cho mèo",
+      "expected": "cat_litter",
+      "intent": "cat_litter",
+      "confidence": 0.8455,
+      "similarity": 0.8097,
+      "margin": 0.7661,
+      "response_intent": "cat_litter",
+      "ms": 9.64
+    },
+    {
+      "question": "nên chải lông cho cún như thế nào",
+      "expected": "dog_grooming",
+      "intent": "dog_grooming",
+      "confidence": 0.9873,
+      "similarity": 0.5959,
+      "margin": 0.9832,
+      "response_intent": "dog_grooming",
+      "ms": 8.06
+    },
+    {
+      "question": "tắm rửa bộ lông của chó",
+      "expected": "dog_grooming",
+      "intent": "dog_grooming",
+      "confidence": 0.8599,
+      "similarity": 0.424,
+      "margin": 0.8511,
+      "response_intent": "dog_grooming",
+      "ms": 6.61
+    },
+    {
+      "question": "cách giữ lông chó sạch",
+      "expected": "dog_grooming",
+      "intent": "dog_grooming",
+      "confidence": 0.8046,
+      "similarity": 0.5281,
+      "margin": 0.7846,
+      "response_intent": "dog_grooming",
+      "ms": 7.52
+    },
+    {
+      "question": "mèo cần được chải lông không",
+      "expected": "cat_grooming",
+      "intent": "cat_grooming",
+      "confidence": 0.9116,
+      "similarity": 0.8889,
+      "margin": 0.9073,
+      "response_intent": "cat_grooming",
+      "ms": 8.34
+    },
+    {
+      "question": "chăm lông mèo nhỏ",
+      "expected": "cat_grooming",
+      "intent": "cat_grooming",
+      "confidence": 0.9155,
+      "similarity": 0.489,
+      "margin": 0.9015,
+      "response_intent": "cat_grooming",
+      "ms": 7.44
+    },
+    {
+      "question": "tắm rửa cho mèo có cần thường xuyên",
+      "expected": "cat_grooming",
+      "intent": "cat_grooming",
+      "confidence": 0.8958,
+      "similarity": 0.8082,
+      "margin": 0.8852,
+      "response_intent": "cat_grooming",
+      "ms": 8.16
+    },
+    {
+      "question": "chó có cần được đi dạo hàng ngày",
+      "expected": "dog_exercise",
+      "intent": "dog_exercise",
+      "confidence": 0.2993,
+      "similarity": 0.4365,
+      "margin": 0.2338,
+      "response_intent": "dog_exercise",
+      "ms": 6.95
+    },
+    {
+      "question": "hoạt động vui chơi cho cún",
+      "expected": "dog_exercise",
+      "intent": "dog_exercise",
+      "confidence": 0.9599,
+      "similarity": 0.6495,
+      "margin": 0.949,
+      "response_intent": "dog_exercise",
+      "ms": 6.64
+    },
+    {
+      "question": "cún con vận động thế nào",
+      "expected": "dog_exercise",
+      "intent": "dog_exercise",
+      "confidence": 0.9325,
+      "similarity": 0.6003,
+      "margin": 0.909,
+      "response_intent": "dog_exercise",
+      "ms": 7.32
+    },
+    {
+      "question": "chuẩn bị góc nghỉ ngơi cho cún",
+      "expected": "dog_home",
+      "intent": "dog_home",
+      "confidence": 0.7719,
+      "similarity": 0.649,
+      "margin": 0.753,
+      "response_intent": "dog_home",
+      "ms": 5.82
+    },
+    {
+      "question": "chó cần ổ ngủ thế nào",
+      "expected": "dog_home",
+      "intent": "dog_home",
+      "confidence": 0.3667,
+      "similarity": 0.3942,
+      "margin": 0.2366,
+      "response_intent": "dog_home",
+      "ms": 5.5
+    },
+    {
+      "question": "chỗ nằm ngoài trời của chó",
+      "expected": "dog_home",
+      "intent": "dog_home",
+      "confidence": 0.9487,
+      "similarity": 0.5693,
+      "margin": 0.9413,
+      "response_intent": "dog_home",
+      "ms": 5.34
+    },
+    {
+      "question": "góc ngủ cho mèo con chuẩn bị sao",
+      "expected": "cat_home",
+      "intent": "cat_home",
+      "confidence": 0.6679,
+      "similarity": 0.6134,
+      "margin": 0.6381,
+      "response_intent": "cat_home",
+      "ms": 6.14
+    },
+    {
+      "question": "nơi nghỉ của mèo cần gì",
+      "expected": "cat_home",
+      "intent": "cat_home",
+      "confidence": 0.4539,
+      "similarity": 0.3409,
+      "margin": 0.3947,
+      "response_intent": "cat_home",
+      "ms": 8.19
+    },
+    {
+      "question": "mèo nên có chỗ ngủ riêng không",
+      "expected": "cat_home",
+      "intent": "cat_home",
+      "confidence": 0.7772,
+      "similarity": 0.5321,
+      "margin": 0.7536,
+      "response_intent": "cat_home",
+      "ms": 6.91
+    },
+    {
+      "question": "tiêm ngừa cho mèo mới nuôi",
+      "expected": "vaccination",
+      "intent": "vaccination",
+      "confidence": 0.535,
+      "similarity": 0.6116,
+      "margin": 0.3952,
+      "response_intent": "vaccination",
+      "ms": 7.75
+    },
+    {
+      "question": "phòng ký sinh trùng cho vật nuôi",
+      "expected": "vaccination",
+      "intent": "fallback",
+      "confidence": 0.1979,
+      "similarity": 0.3648,
+      "margin": 0.0292,
+      "response_intent": "fallback",
+      "ms": 8.51
+    },
+    {
+      "question": "chó nên tiêm vaccine khi nào",
+      "expected": "vaccination",
+      "intent": "vaccination",
+      "confidence": 0.9224,
+      "similarity": 0.6577,
+      "margin": 0.9126,
+      "response_intent": "vaccination",
+      "ms": 8.73
+    },
+    {
+      "question": "vệ sinh đồ dùng của vật nuôi thế nào",
+      "expected": "hygiene",
+      "intent": "hygiene",
+      "confidence": 0.8204,
+      "similarity": 0.4734,
+      "margin": 0.7147,
+      "response_intent": "hygiene",
+      "ms": 8.19
+    },
+    {
+      "question": "rửa tay sau khi chăm mèo chó",
+      "expected": "hygiene",
+      "intent": "hygiene",
+      "confidence": 0.7938,
+      "similarity": 0.7134,
+      "margin": 0.7885,
+      "response_intent": "hygiene",
+      "ms": 8.43
+    },
+    {
+      "question": "làm sạch dụng cụ cho pet",
+      "expected": "hygiene",
+      "intent": "hygiene",
+      "confidence": 0.6051,
+      "similarity": 0.6354,
+      "margin": 0.4202,
+      "response_intent": "hygiene",
+      "ms": 8.58
+    },
+    {
+      "question": "có nên đánh răng cho pet",
+      "expected": "dental",
+      "intent": "dental",
+      "confidence": 0.9379,
+      "similarity": 0.675,
+      "margin": 0.9311,
+      "response_intent": "dental",
+      "ms": 7.3
+    },
+    {
+      "question": "chăm sóc nha khoa cho chó mèo",
+      "expected": "dental",
+      "intent": "pet_care_tips",
+      "confidence": 0.704,
+      "similarity": 0.5749,
+      "margin": 0.6794,
+      "response_intent": "pet_care_tips",
+      "ms": 6.97
+    },
+    {
+      "question": "cún có cần chải răng",
+      "expected": "dental",
+      "intent": "dental",
+      "confidence": 0.9399,
+      "similarity": 0.6209,
+      "margin": 0.922,
+      "response_intent": "dental",
+      "ms": 5.82
+    },
+    {
+      "question": "muốn đón mèo mới thì sắm gì",
+      "expected": "adoption",
+      "intent": "adoption",
+      "confidence": 0.7038,
+      "similarity": 0.5306,
+      "margin": 0.6035,
+      "response_intent": "adoption",
+      "ms": 6.86
+    },
+    {
+      "question": "trước khi nhận nuôi một chú chó cần nghĩ gì",
+      "expected": "adoption",
+      "intent": "adoption",
+      "confidence": 0.9474,
+      "similarity": 0.7151,
+      "margin": 0.9241,
+      "response_intent": "adoption",
+      "ms": 7.57
+    },
+    {
+      "question": "mới bắt đầu nuôi thú cưng nên chuẩn bị",
+      "expected": "adoption",
+      "intent": "adoption",
+      "confidence": 0.8821,
+      "similarity": 0.5445,
+      "margin": 0.8384,
+      "response_intent": "adoption",
+      "ms": 7.12
+    },
+    {
+      "question": "cún thất lạc thì tìm thế nào",
+      "expected": "lost_pet",
+      "intent": "lost_pet",
+      "confidence": 0.9557,
+      "similarity": 0.6163,
+      "margin": 0.9483,
+      "response_intent": "lost_pet",
+      "ms": 7.5
+    },
+    {
+      "question": "gắn vi mạch nhận diện cho chó",
+      "expected": "lost_pet",
+      "intent": "lost_pet",
+      "confidence": 0.7308,
+      "similarity": 0.5174,
+      "margin": 0.6805,
+      "response_intent": "lost_pet",
+      "ms": 7.77
+    },
+    {
+      "question": "thẻ nhận dạng chó có tác dụng gì",
+      "expected": "lost_pet",
+      "intent": "fallback",
+      "confidence": 0.2473,
+      "similarity": 0.2411,
+      "margin": 0.1466,
+      "response_intent": "fallback",
+      "ms": 7.86
+    },
+    {
+      "question": "nên kiểm tra sức khỏe thú cưng định kỳ không",
+      "expected": "vet",
+      "intent": "vet",
+      "confidence": 0.9956,
+      "similarity": 0.7846,
+      "margin": 0.995,
+      "response_intent": "vet",
+      "ms": 9.2
+    },
+    {
+      "question": "đưa cún khám tổng quát",
+      "expected": "vet",
+      "intent": "vet",
+      "confidence": 0.832,
+      "similarity": 0.7654,
+      "margin": 0.8201,
+      "response_intent": "vet",
+      "ms": 7.73
+    },
+    {
+      "question": "mèo có cần gặp bác sĩ thú y thường xuyên",
+      "expected": "vet",
+      "intent": "vet",
+      "confidence": 0.3564,
+      "similarity": 0.466,
+      "margin": 0.1692,
+      "response_intent": "vet",
+      "ms": 6.72
+    },
+    {
+      "question": "cách sửa lỗi npm",
+      "expected": "fallback",
+      "intent": "fallback",
+      "confidence": 0.0,
+      "similarity": 0.0,
+      "margin": 0.0,
+      "response_intent": "fallback",
+      "ms": 0.04
+    },
+    {
+      "question": "tìm quán ăn ngon",
+      "expected": "fallback",
+      "intent": "fallback",
+      "confidence": 0.0269,
+      "similarity": 0.0398,
+      "margin": 0.0093,
+      "response_intent": "fallback",
+      "ms": 7.51
+    },
+    {
+      "question": "tôi cần giải bài toán",
+      "expected": "fallback",
+      "intent": "fallback",
+      "confidence": 0.9968,
+      "similarity": 0.5704,
+      "margin": 0.9967,
+      "response_intent": "fallback",
+      "ms": 5.44
+    },
+    {
+      "question": "cho mình vài mẹo chăm chó các kiểu",
+      "expected": "dog_care_tips",
+      "intent": "dog_care_tips",
+      "confidence": 0.8617,
+      "similarity": 0.739,
+      "margin": 0.8079,
+      "response_intent": "dog_care_tips",
+      "ms": 6.8
+    },
+    {
+      "question": "cún nhà mình cần chăm sóc hằng ngày ra sao",
+      "expected": "dog_care_tips",
+      "intent": "dog_care_tips",
+      "confidence": 0.5516,
+      "similarity": 0.5689,
+      "margin": 0.4594,
+      "response_intent": "dog_care_tips",
+      "ms": 9.78
+    },
+    {
+      "question": "chỉ mình vài mẹo nuôi mèo",
+      "expected": "cat_care_tips",
+      "intent": "cat_care_tips",
+      "confidence": 0.7386,
+      "similarity": 0.5235,
+      "margin": 0.6582,
+      "response_intent": "cat_care_tips",
+      "ms": 6.27
+    },
+    {
+      "question": "mỗi ngày cần làm gì để chăm mèo",
+      "expected": "cat_care_tips",
+      "intent": "cat_care_tips",
+      "confidence": 0.7451,
+      "similarity": 0.6788,
+      "margin": 0.6617,
+      "response_intent": "cat_care_tips",
+      "ms": 7.23
+    },
+    {
+      "question": "hướng dẫn chăm sóc vật nuôi mỗi ngày",
+      "expected": "pet_care_tips",
+      "intent": "pet_care_tips",
+      "confidence": 0.6761,
+      "similarity": 0.6144,
+      "margin": 0.6604,
+      "response_intent": "pet_care_tips",
+      "ms": 7.48
+    },
+    {
+      "question": "xin vài bí quyết chăm thú cưng",
+      "expected": "pet_care_tips",
+      "intent": "pet_care_tips",
+      "confidence": 0.8711,
+      "similarity": 0.6367,
+      "margin": 0.848,
+      "response_intent": "pet_care_tips",
+      "ms": 6.34
+    },
+    {
+      "question": "cún hay tè ra sàn làm sao tập đúng chỗ",
+      "expected": "dog_toilet",
+      "intent": "dog_toilet",
+      "confidence": 0.6888,
+      "similarity": 0.3965,
+      "margin": 0.6589,
+      "response_intent": "dog_toilet",
+      "ms": 7.41
+    },
+    {
+      "question": "làm sao dạy chó con không ị trong nhà",
+      "expected": "dog_toilet",
+      "intent": "dog_toilet",
+      "confidence": 0.2563,
+      "similarity": 0.3546,
+      "margin": 0.1229,
+      "response_intent": "dog_toilet",
+      "ms": 6.55
+    },
+    {
+      "question": "cún cứ gặp dép là nhai",
+      "expected": "dog_chewing",
+      "intent": "dog_chewing",
+      "confidence": 0.7375,
+      "similarity": 0.3919,
+      "margin": 0.7249,
+      "response_intent": "dog_chewing",
+      "ms": 7.1
+    },
+    {
+      "question": "chó nhà mình gặm hết đồ đạc",
+      "expected": "dog_chewing",
+      "intent": "dog_chewing",
+      "confidence": 0.92,
+      "similarity": 0.4928,
+      "margin": 0.8977,
+      "response_intent": "dog_chewing",
+      "ms": 6.79
+    },
+    {
+      "question": "làm sao tập lệnh nằm cho cún",
+      "expected": "dog_training",
+      "intent": "dog_training",
+      "confidence": 0.8165,
+      "similarity": 0.4076,
+      "margin": 0.7294,
+      "response_intent": "dog_training",
+      "ms": 7.42
+    },
+    {
+      "question": "mình muốn huấn luyện cún nghe hiệu lệnh đơn giản",
+      "expected": "dog_training",
+      "intent": "dog_training",
+      "confidence": 0.8806,
+      "similarity": 0.4203,
+      "margin": 0.8188,
+      "response_intent": "dog_training",
+      "ms": 6.42
+    },
+    {
+      "question": "đi bộ với cún mà dây luôn căng",
+      "expected": "dog_leash",
+      "intent": "dog_leash",
+      "confidence": 0.6223,
+      "similarity": 0.4802,
+      "margin": 0.5337,
+      "response_intent": "dog_leash",
+      "ms": 7.74
+    },
+    {
+      "question": "chó cứ kéo mình về phía trước lúc dắt",
+      "expected": "dog_leash",
+      "intent": "dog_leash",
+      "confidence": 0.2994,
+      "similarity": 0.39,
+      "margin": 0.1925,
+      "response_intent": "dog_leash",
+      "ms": 6.28
+    },
+    {
+      "question": "làm thế nào để cún chạy lại khi mình gọi",
+      "expected": "dog_recall",
+      "intent": "dog_recall",
+      "confidence": 0.6286,
+      "similarity": 0.4106,
+      "margin": 0.4351,
+      "response_intent": "dog_recall",
+      "ms": 7.8
+    },
+    {
+      "question": "gọi tên chó mà nó chẳng đến",
+      "expected": "dog_recall",
+      "intent": "dog_recall",
+      "confidence": 0.9045,
+      "similarity": 0.4286,
+      "margin": 0.8609,
+      "response_intent": "dog_recall",
+      "ms": 7.38
+    },
+    {
+      "question": "mình đi học cún không chịu ở nhà một mình",
+      "expected": "dog_alone",
+      "intent": "dog_alone",
+      "confidence": 0.9734,
+      "similarity": 0.9107,
+      "margin": 0.9712,
+      "response_intent": "dog_alone",
+      "ms": 7.38
+    },
+    {
+      "question": "chó căng thẳng mỗi lúc cả nhà ra ngoài",
+      "expected": "dog_alone",
+      "intent": "fallback",
+      "confidence": 0.1704,
+      "similarity": 0.3733,
+      "margin": 0.0479,
+      "response_intent": "fallback",
+      "ms": 9.07
+    },
+    {
+      "question": "bé cún cứ có người đi ngang lại sủa",
+      "expected": "dog_barking",
+      "intent": "dog_barking",
+      "confidence": 0.6082,
+      "similarity": 0.3899,
+      "margin": 0.5848,
+      "response_intent": "dog_barking",
+      "ms": 8.55
+    },
+    {
+      "question": "làm gì để chó không sủa ầm ĩ",
+      "expected": "dog_barking",
+      "intent": "dog_barking",
+      "confidence": 0.5699,
+      "similarity": 0.2829,
+      "margin": 0.481,
+      "response_intent": "dog_barking",
+      "ms": 7.93
+    },
+    {
+      "question": "mỗi lần trời giông cún lại trốn",
+      "expected": "dog_noise",
+      "intent": "fallback",
+      "confidence": 0.0951,
+      "similarity": 0.4132,
+      "margin": 0.0233,
+      "response_intent": "fallback",
+      "ms": 7.05
+    },
+    {
+      "question": "làm sao giúp chó khi nghe pháo hoa",
+      "expected": "dog_noise",
+      "intent": "dog_noise",
+      "confidence": 0.9476,
+      "similarity": 0.4795,
+      "margin": 0.9431,
+      "response_intent": "dog_noise",
+      "ms": 10.2
+    },
+    {
+      "question": "đi xa bằng ô tô cùng chó cần chuẩn bị gì",
+      "expected": "dog_travel",
+      "intent": "dog_travel",
+      "confidence": 0.9252,
+      "similarity": 0.4198,
+      "margin": 0.9159,
+      "response_intent": "dog_travel",
+      "ms": 7.98
+    },
+    {
+      "question": "cún chưa quen ngồi xe hơi",
+      "expected": "dog_travel",
+      "intent": "dog_travel",
+      "confidence": 0.5598,
+      "similarity": 0.3712,
+      "margin": 0.5187,
+      "response_intent": "dog_travel",
+      "ms": 8.54
+    },
+    {
+      "question": "cún con chơi món đồ nào an toàn",
+      "expected": "dog_toys",
+      "intent": "dog_toys",
+      "confidence": 0.8601,
+      "similarity": 0.6497,
+      "margin": 0.8057,
+      "response_intent": "dog_toys",
+      "ms": 9.34
+    },
+    {
+      "question": "nên chọn loại đồ chơi gì cho chó",
+      "expected": "dog_toys",
+      "intent": "dog_toys",
+      "confidence": 0.9799,
+      "similarity": 0.6271,
+      "margin": 0.9743,
+      "response_intent": "dog_toys",
+      "ms": 8.79
+    },
+    {
+      "question": "trời mưa không dắt chó ra ngoài thì chơi gì",
+      "expected": "dog_indoor_games",
+      "intent": "dog_indoor_games",
+      "confidence": 0.711,
+      "similarity": 0.5598,
+      "margin": 0.6821,
+      "response_intent": "dog_indoor_games",
+      "ms": 8.05
+    },
+    {
+      "question": "gợi ý game trong phòng cho cún",
+      "expected": "dog_indoor_games",
+      "intent": "dog_indoor_games",
+      "confidence": 0.5813,
+      "similarity": 0.4842,
+      "margin": 0.4332,
+      "response_intent": "dog_indoor_games",
+      "ms": 7.29
+    },
+    {
+      "question": "ở nhà chơi trò nào cùng mèo",
+      "expected": "cat_play",
+      "intent": "cat_play",
+      "confidence": 0.3278,
+      "similarity": 0.4064,
+      "margin": 0.2694,
+      "response_intent": "cat_play",
+      "ms": 6.72
+    },
+    {
+      "question": "làm gì cho mèo đỡ chán",
+      "expected": "cat_play",
+      "intent": "fallback",
+      "confidence": 0.1449,
+      "similarity": 0.4017,
+      "margin": 0.0246,
+      "response_intent": "fallback",
+      "ms": 7.07
+    },
+    {
+      "question": "mèo cứ cào rách ghế nhà mình",
+      "expected": "cat_scratching",
+      "intent": "cat_scratching",
+      "confidence": 0.9095,
+      "similarity": 0.5816,
+      "margin": 0.8914,
+      "response_intent": "cat_scratching",
+      "ms": 6.88
+    },
+    {
+      "question": "hướng dẫn cho mèo quen cây cào",
+      "expected": "cat_scratching",
+      "intent": "cat_scratching",
+      "confidence": 0.4788,
+      "similarity": 0.2496,
+      "margin": 0.4151,
+      "response_intent": "cat_scratching",
+      "ms": 7.43
+    },
+    {
+      "question": "mới đón bé mèo về mà nó cứ trốn",
+      "expected": "cat_settle",
+      "intent": "cat_settle",
+      "confidence": 0.8714,
+      "similarity": 0.4148,
+      "margin": 0.8452,
+      "response_intent": "cat_settle",
+      "ms": 6.54
+    },
+    {
+      "question": "làm sao để mèo thích nghi khi đổi nhà",
+      "expected": "cat_settle",
+      "intent": "cat_settle",
+      "confidence": 0.4074,
+      "similarity": 0.6645,
+      "margin": 0.3667,
+      "response_intent": "cat_settle",
+      "ms": 6.99
+    },
+    {
+      "question": "đã có mèo rồi giờ đón thêm một bé làm quen sao",
+      "expected": "cat_introduction",
+      "intent": "fallback",
+      "confidence": 0.2005,
+      "similarity": 0.4243,
+      "margin": 0.1224,
+      "response_intent": "fallback",
+      "ms": 10.01
+    },
+    {
+      "question": "hai bé mèo mới gặp nhau cần làm gì",
+      "expected": "cat_introduction",
+      "intent": "cat_introduction",
+      "confidence": 0.815,
+      "similarity": 0.4302,
+      "margin": 0.6939,
+      "response_intent": "cat_introduction",
+      "ms": 8.72
+    },
+    {
+      "question": "nhà có cún giờ đón mèo cần giới thiệu sao",
+      "expected": "dog_cat_introduction",
+      "intent": "dog_cat_introduction",
+      "confidence": 0.3064,
+      "similarity": 0.6031,
+      "margin": 0.1891,
+      "response_intent": "dog_cat_introduction",
+      "ms": 5.87
+    },
+    {
+      "question": "giúp hai loài chó mèo quen nhau",
+      "expected": "dog_cat_introduction",
+      "intent": "fallback",
+      "confidence": 0.006,
+      "similarity": 0.2488,
+      "margin": 0.0011,
+      "response_intent": "fallback",
+      "ms": 7.46
+    },
+    {
+      "question": "nhà có bạn tới chơi mèo chạy trốn",
+      "expected": "cat_visitors",
+      "intent": "fallback",
+      "confidence": 0.1927,
+      "similarity": 0.371,
+      "margin": 0.0837,
+      "response_intent": "fallback",
+      "ms": 6.99
+    },
+    {
+      "question": "có cách giúp mèo bình tĩnh trước khách lạ không",
+      "expected": "cat_visitors",
+      "intent": "cat_visitors",
+      "confidence": 0.7078,
+      "similarity": 0.2982,
+      "margin": 0.6697,
+      "response_intent": "cat_visitors",
+      "ms": 8.57
+    },
+    {
+      "question": "đưa mèo đi khám bằng ô tô cần lồng thế nào",
+      "expected": "cat_travel",
+      "intent": "cat_travel",
+      "confidence": 0.5705,
+      "similarity": 0.4564,
+      "margin": 0.5038,
+      "response_intent": "cat_travel",
+      "ms": 8.38
+    },
+    {
+      "question": "mèo sợ chiếc carrier làm sao tập quen",
+      "expected": "cat_travel",
+      "intent": "cat_travel",
+      "confidence": 0.3302,
+      "similarity": 0.4836,
+      "margin": 0.2455,
+      "response_intent": "cat_travel",
+      "ms": 7.3
+    },
+    {
+      "question": "căn hộ nhỏ nuôi mèo cần bố trí sao",
+      "expected": "cat_indoor",
+      "intent": "cat_indoor",
+      "confidence": 0.7162,
+      "similarity": 0.7596,
+      "margin": 0.6771,
+      "response_intent": "cat_indoor",
+      "ms": 11.15
+    },
+    {
+      "question": "mèo indoor không ra ngoài cần lưu ý gì",
+      "expected": "cat_indoor",
+      "intent": "cat_indoor",
+      "confidence": 0.9455,
+      "similarity": 0.5412,
+      "margin": 0.9356,
+      "response_intent": "cat_indoor",
+      "ms": 10.6
+    },
+    {
+      "question": "mùa hè nắng gắt chăm cún ra sao",
+      "expected": "pet_hot_weather",
+      "intent": "pet_hot_weather",
+      "confidence": 0.8417,
+      "similarity": 0.5745,
+      "margin": 0.776,
+      "response_intent": "pet_hot_weather",
+      "ms": 9.17
+    },
+    {
+      "question": "giữ mèo dễ chịu khi trời oi nóng",
+      "expected": "pet_hot_weather",
+      "intent": "pet_hot_weather",
+      "confidence": 0.888,
+      "similarity": 0.4046,
+      "margin": 0.8831,
+      "response_intent": "pet_hot_weather",
+      "ms": 9.58
+    },
+    {
+      "question": "mình nên để bát nước uống mèo ở đâu",
+      "expected": "cat_water",
+      "intent": "cat_water",
+      "confidence": 0.9617,
+      "similarity": 0.4867,
+      "margin": 0.9582,
+      "response_intent": "cat_water",
+      "ms": 7.84
+    },
+    {
+      "question": "mèo thích nước chuyển động dùng gì",
+      "expected": "cat_water",
+      "intent": "cat_water",
+      "confidence": 0.7397,
+      "similarity": 0.5825,
+      "margin": 0.6834,
+      "response_intent": "cat_water",
+      "ms": 7.96
+    },
+    {
+      "question": "đồ chơi của cún có cần vệ sinh không",
+      "expected": "pet_toy_clean",
+      "intent": "fallback",
+      "confidence": 0.3072,
+      "similarity": 0.3939,
+      "margin": 0.035,
+      "response_intent": "fallback",
+      "ms": 6.89
+    },
+    {
+      "question": "làm sạch toy mèo như thế nào",
+      "expected": "pet_toy_clean",
+      "intent": "fallback",
+      "confidence": 0.1975,
+      "similarity": 0.6521,
+      "margin": 0.0854,
+      "response_intent": "fallback",
+      "ms": 7.08
+    }
+  ]
+}

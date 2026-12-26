@@ -44,12 +44,11 @@ const RightPanel = () => {
           )}
           {!isLoading &&
             suggestedUsers?.map((user) => (
-              <Link
-                to={`/profile/${user.username}`}
-                className="suggest-person"
-                key={user._id}
-              >
-                <div className="flex gap-2 items-center">
+              <div className="suggest-person" key={user._id}>
+                <Link
+                  to={`/profile/${user.username}`}
+                  className="flex gap-2 items-center min-w-0"
+                >
                   <div className="avatar">
                     <div className="w-8 rounded-full">
                       <img src={user.profileImg || "/avatar-placeholder.png"} />
@@ -63,19 +62,41 @@ const RightPanel = () => {
                       @{user.username}
                     </span>
                   </div>
-                </div>
+                </Link>
                 <div>
                   <button
                     className="btn bg-white text-black hover:bg-white hover:opacity-90 rounded-full btn-sm"
+                    disabled={isPending}
+                    style={
+                      user.requestPending
+                        ? {
+                            whiteSpace: "normal",
+                            maxWidth: 86,
+                            lineHeight: 1.2,
+                          }
+                        : undefined
+                    }
+                    title={
+                      user.requestPending ? "Hủy yêu cầu theo dõi" : "Theo dõi"
+                    }
+                    aria-label={
+                      user.requestPending ? "Hủy yêu cầu theo dõi" : "Theo dõi"
+                    }
                     onClick={(e) => {
                       e.preventDefault();
                       follow(user._id);
                     }}
                   >
-                    {isPending ? <LoadingSpinner size="sm" /> : "Theo dõi"}
+                    {isPending ? (
+                      <LoadingSpinner size="sm" />
+                    ) : user.requestPending ? (
+                      "Đã gửi yêu cầu"
+                    ) : (
+                      "Theo dõi"
+                    )}
                   </button>
                 </div>
-              </Link>
+              </div>
             ))}
         </div>
       </div>

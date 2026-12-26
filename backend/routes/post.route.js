@@ -9,6 +9,7 @@ import {
   getLikedPosts,
   getUserPosts,
   likeUnlikePost,
+  setProfilePin,
 } from "../controllers/post.controller.js";
 
 import Post from "../models/post.model.js";
@@ -31,6 +32,7 @@ router.get("/user/:username", protectRoute, getUserPosts);
 router.post("/create", protectRoute, createPost);
 router.post("/like/:id", protectRoute, likeUnlikePost);
 router.post("/comment/:id", protectRoute, commentOnPost);
+router.patch("/pin/:id", protectRoute, setProfilePin);
 router.delete("/:id", protectRoute, deletePost);
 
 export default router;

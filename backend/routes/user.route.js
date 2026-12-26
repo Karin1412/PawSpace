@@ -38,6 +38,11 @@ router.post("/requests/:id", protectRoute, async (req, res) => {
       .to("user:" + id)
       .emit("notification:new");
   }
+  req.app
+    .get("io")
+    ?.to("user:" + req.user.id)
+    .to("user:" + id)
+    .emit("follow:changed");
   res.json({ ok: true });
 });
 

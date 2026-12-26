@@ -1,0 +1,233 @@
+[
+  {
+    "id": "dog-water",
+    "title": "Nước uống và bát ăn cho chó",
+    "species": "dog",
+    "category": "Dinh dưỡng",
+    "keywords": "nước sạch uống nước bát ăn bát nước chó con",
+    "text": "Để chó luôn tiếp cận được nước sạch. Rửa bát thức ăn và bát nước thường xuyên; chọn thức ăn phù hợp với giai đoạn phát triển.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dog-food",
+    "title": "Chọn thức ăn cho chó con",
+    "species": "dog",
+    "category": "Dinh dưỡng",
+    "keywords": "cún con puppy đồ ăn khẩu phần dinh dưỡng thức ăn chó",
+    "text": "Ưu tiên thức ăn được thiết kế cho chó con; với giống chó lớn, lưu ý sản phẩm dành cho nhóm giống lớn. Trao đổi với bác sĩ thú y về lựa chọn phù hợp.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dog-exercise",
+    "title": "Vận động và vui chơi của chó",
+    "species": "dog",
+    "category": "Hành vi",
+    "keywords": "dắt chó đi dạo vận động chơi ném bóng hoạt động giải trí",
+    "text": "Cho chó vận động và chơi dưới sự giám sát. Mức hoạt động phù hợp phụ thuộc vào tuổi, thể trạng và giống. Vui chơi cũng giúp giảm buồn chán.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dog-rest",
+    "title": "Nơi nghỉ ngơi của chó",
+    "species": "dog",
+    "category": "Môi trường",
+    "keywords": "chuồng giường chỗ ngủ đệm chăn bóng râm ngoài trời",
+    "text": "Chuẩn bị chỗ nằm yên tĩnh, sạch và khô ráo. Giặt vật lót đều đặn. Khi chó ở ngoài trời, cần nước và bóng mát lúc nóng, nơi trú kín lúc lạnh.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dog-groom",
+    "title": "Chăm sóc lông chó",
+    "species": "dog",
+    "category": "Vệ sinh",
+    "keywords": "chải lông tắm rụng lông lông rối",
+    "text": "Chải lông chó đều đặn. Khi tắm, loại bỏ phần lông rối một cách an toàn và xả sạch chất làm sạch trên lông.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dog-ident",
+    "title": "Nhận diện chó thất lạc",
+    "species": "dog",
+    "category": "An toàn",
+    "keywords": "đi lạc thất lạc vòng cổ thẻ tên microchip",
+    "text": "Thẻ nhận diện trên vòng cổ và microchip có thể hỗ trợ tìm lại chó khi bị thất lạc.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/dog-care/general-dog-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dog-vet",
+    "title": "Khám sức khỏe định kỳ cho chó",
+    "species": "dog",
+    "category": "Phòng bệnh",
+    "keywords": "khám thú y kiểm tra sức khỏe định kỳ chó",
+    "text": "Duy trì các buổi khám thú y để theo dõi sức khỏe của chó và góp phần hạn chế nguy cơ lây bệnh.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/dogs.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-food",
+    "title": "Dinh dưỡng mèo theo tuổi",
+    "species": "cat",
+    "category": "Dinh dưỡng",
+    "keywords": "mèo con kitten thức ăn cho mèo taurine đồ ăn",
+    "text": "Chọn thức ăn cân đối dành cho mèo theo giai đoạn phát triển. Thức ăn đầy đủ cho mèo cần cung cấp taurine. Luôn chuẩn bị nước sạch.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/cat-care/general-cat-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-groom",
+    "title": "Chải lông cho mèo",
+    "species": "cat",
+    "category": "Vệ sinh",
+    "keywords": "chải lông mèo tắm lông rụng búi lông",
+    "text": "Chải lông mèo thường xuyên để giữ lông sạch, giúp giảm lông rụng và búi lông. Nhiều mèo không cần tắm thường xuyên.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/cat-care/general-cat-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-rest",
+    "title": "Chỗ ngủ và không gian cho mèo",
+    "species": "cat",
+    "category": "Môi trường",
+    "keywords": "mèo trong nhà chỗ nằm giường ngủ chăn ổ mèo",
+    "text": "Bố trí nơi ngủ riêng, sạch, khô, ấm cho mèo; giặt vật lót định kỳ. Nuôi trong nhà giúp hạn chế một số nguy cơ từ môi trường ngoài trời.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/cat-care/general-cat-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-litter",
+    "title": "Vệ sinh khay cát mèo",
+    "species": "cat",
+    "category": "Vệ sinh",
+    "keywords": "khay cát nhà vệ sinh dọn cát mèo đi vệ sinh litter box",
+    "text": "Đặt khay cát ở vị trí yên tĩnh, dễ tiếp cận, dọn chất thải mỗi ngày. Nếu mèo không dùng khay như bình thường, trao đổi với bác sĩ thú y.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/pet-care/cat-care/general-cat-care",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-litter-count",
+    "title": "Số khay cát khi nuôi nhiều mèo",
+    "species": "cat",
+    "category": "Môi trường",
+    "keywords": "bao nhiêu khay cát số lượng khay nhiều mèo hai mèo",
+    "text": "Bố trí một khay cho mỗi mèo và thêm một khay dự phòng. Đặt khay tránh nơi chế biến thực phẩm; rửa tay sau khi vệ sinh.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/cats.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-adopt",
+    "title": "Chuẩn bị đón mèo mới",
+    "species": "cat",
+    "category": "Nhận nuôi",
+    "keywords": "mới nuôi mèo con nhận nuôi đón mèo mới chọn mèo",
+    "text": "Tìm hiểu nhu cầu thức ăn và môi trường sống của mèo trước khi nhận nuôi. Chuẩn bị nơi ở, nước, thức ăn và khay cát. Sắp xếp lịch khám thú y sau khi đón mèo.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/cats.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "cat-vaccine",
+    "title": "Tiêm phòng và theo dõi mèo",
+    "species": "cat",
+    "category": "Phòng bệnh",
+    "keywords": "tiêm vắc xin vaccine tiêm phòng mèo lịch tiêm",
+    "text": "Trao đổi với bác sĩ thú y về các loại vaccine cần thiết và lịch phù hợp. Cung cấp thông tin về việc mèo sống trong nhà hay ra ngoài và tiếp xúc với động vật khác.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/cats.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "hygiene-hands",
+    "title": "Rửa tay khi chăm sóc thú cưng",
+    "species": "all",
+    "category": "Vệ sinh",
+    "keywords": "rửa tay xà phòng thức ăn đồ chơi dọn phân chăm sóc",
+    "text": "Rửa tay bằng nước và xà phòng sau khi tiếp xúc, cho thú cưng ăn hoặc thu dọn chất thải và đồ dùng của chúng.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/index.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "hygiene-supplies",
+    "title": "Vệ sinh vật dụng thú cưng",
+    "species": "all",
+    "category": "Vệ sinh",
+    "keywords": "làm sạch chuồng bát đồ dùng khử khuẩn nhà bếp",
+    "text": "Vệ sinh vật dụng của thú cưng tách khỏi những nơi chuẩn bị thức ăn cho người. Thu dọn chất thải đúng cách và rửa tay sau khi dọn.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/index.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "prevention",
+    "title": "Chăm sóc phòng bệnh định kỳ",
+    "species": "all",
+    "category": "Phòng bệnh",
+    "keywords": "vaccine tiêm phòng tẩy giun ve bọ chét khám định kỳ",
+    "text": "Bác sĩ thú y có thể tư vấn kế hoạch khám, tiêm phòng và kiểm soát ký sinh trùng dựa trên nhu cầu của từng thú cưng.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/index.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "adopt-plan",
+    "title": "Lập kế hoạch nhận nuôi thú cưng",
+    "species": "all",
+    "category": "Nhận nuôi",
+    "keywords": "trước khi nhận nuôi chuẩn bị thời gian chi phí chăm sóc thú cưng",
+    "text": "Cân nhắc tuổi thọ, kích thước, thời gian chăm sóc, không gian sống, chi phí thức ăn và thú y trước khi quyết định nhận nuôi.",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/about/index.html",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "dentistry",
+    "title": "Chăm sóc răng miệng thú cưng",
+    "species": "all",
+    "category": "Vệ sinh",
+    "keywords": "đánh răng răng miệng cao răng mảng bám chó mèo",
+    "text": "Chải răng có thể giúp giảm mảng bám nhưng không thay thế việc chăm sóc nha khoa chuyên nghiệp. Hỏi bác sĩ thú y về cách chăm sóc và sản phẩm phù hợp, đặc biệt khi thú cưng có dấu hiệu đau miệng.",
+    "publisher": "AVMA",
+    "url": "https://avma.org/petdental",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "emergency",
+    "title": "Khi nghi ngờ thú cưng gặp cấp cứu",
+    "species": "all",
+    "category": "Khẩn cấp",
+    "keywords": "khó thở ngộ độc co giật bất tỉnh cấp cứu nuốt chất độc",
+    "text": "Nếu thú cưng nghi bị ngộ độc hoặc có dấu hiệu nghiêm trọng như khó thở, co giật hay bất tỉnh, liên hệ cơ sở thú y ngay. Đừng trì hoãn việc khám để chờ câu trả lời từ chatbot.",
+    "publisher": "ASPCA",
+    "url": "https://www.aspca.org/news/what-do-if-your-pet-poisoned",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "vet-consult",
+    "title": "Khi cần tư vấn riêng của bác sĩ thú y",
+    "species": "all",
+    "category": "Phòng bệnh",
+    "keywords": "chẩn đoán kê thuốc liều thuốc điều trị bệnh sức khỏe",
+    "text": "Trao đổi trực tiếp với bác sĩ thú y về vấn đề sức khỏe, hành vi, dinh dưỡng hoặc điều trị của từng thú cưng. Thông tin chăm sóc chung không thay thế đánh giá chuyên môn.",
+    "publisher": "AVMA",
+    "url": "https://avma.org/resources/pet-owners",
+    "accessed": "2026-12-21"
+  }
+]

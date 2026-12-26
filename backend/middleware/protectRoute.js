@@ -23,12 +23,10 @@ export const protectRoute = async (req, res, next) => {
     const user = await User.findById(decoded.userId).select("-password");
 
     if (user?.locked)
-      return res
-        .status(403)
-        .json({
-          code: "ACCOUNT_LOCKED",
-          error: "Tài khoản của bạn hiện đang bị khóa.",
-        });
+      return res.status(403).json({
+        code: "ACCOUNT_LOCKED",
+        error: "Tài khoản của bạn hiện đang bị khóa.",
+      });
     if (!user || user.role !== "user") {
       return res.status(404).json({ error: "User not found" });
     }

@@ -1,3 +1,5 @@
+import Conversation from "../models/aiConversation.js";
+import { createAiHandlers } from "../lib/aiHandlers.js";
 import { visiblePosts } from "../lib/utils/privacy.js";
 import express from "express";
 import mongoose from "mongoose";
@@ -33,12 +35,18 @@ const Reminder = model("PetReminder", {
   due: Date,
   done: { type: Boolean, default: false },
 });
-const Turn = model("AITurn", {
-  owner: id,
-  question: String,
-  answer: String,
-  sources: [String],
-});
+const turnSchema = new mongoose.Schema(
+  {
+    owner: id,
+    conversation: { type: id, ref: "AIConversation", default: null },
+    question: String,
+    answer: String,
+    sources: [String],
+  },
+  { timestamps: true },
+);
+turnSchema.index({ owner: 1, conversation: 1, _id: -1 });
+const Turn = mongoose.model("AITurn", turnSchema);
 const wrap = (fn) => async (req, res) => {
   try {
     await fn(req, res);
@@ -244,47 +252,14 @@ router.patch(
     ),
   ),
 );
-router.get(
-  "/ai",
-  wrap(async (req, res) =>
-    res.json(
-      await Turn.find({ owner: req.user.id }).sort("-createdAt").limit(30),
-    ),
-  ),
-);
-router.post(
-  "/ai",
-  wrap(async (req, res) => {
-    const question = text(req.body.question, 1500);
-    if (!question) return res.status(400).json({ error: "Question required" });
-    let result;
-    try {
-      const r = await fetch(
-        (process.env.AI_SERVICE_URL || "http://127.0.0.1:8000") + "/ask",
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question }),
-          signal: AbortSignal.timeout(60000),
-        },
-      );
-      if (!r.ok) throw Error();
-      result = await r.json();
-    } catch {
-      return res
-        .status(503)
-        .json({ error: "AI service unavailable. Start FastAPI." });
-    }
-    res.json(
-      await Turn.create({
-        owner: req.user.id,
-        question,
-        answer: result.answer,
-        sources: result.sources,
-      }),
-    );
-  }),
-);
+const ai = createAiHandlers({ Turn, Conversation });
+router.get("/ai/status", wrap(ai.status));
+router.get("/ai/conversations", wrap(ai.list));
+router.post("/ai/conversations", wrap(ai.create));
+router.patch("/ai/conversations/:id", wrap(ai.rename));
+router.delete("/ai/conversations/:id", wrap(ai.remove));
+router.get("/ai/conversations/:id/turns", wrap(ai.history));
+router.post("/ai/conversations/:id/turns", wrap(ai.ask));
 router.use("/admin", (req, res, next) =>
   req.user.role === "admin" ? next() : res.sendStatus(403),
 );

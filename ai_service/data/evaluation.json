@@ -1,0 +1,35 @@
+[
+  {
+    "question": "Mèo không dùng khay cát thì sao?",
+    "expected": ["cat-litter"]
+  },
+  { "question": "Mèo con ăn gì?", "expected": ["cat-food"] },
+  { "question": "Chó cần đi dạo không?", "expected": ["dog-exercise"] },
+  {
+    "question": "Tôi vừa nhận nuôi mèo, cần chuẩn bị gì?",
+    "expected": ["cat-adopt"]
+  },
+  {
+    "question": "Nhà có hai mèo cần bao nhiêu khay cát?",
+    "expected": ["cat-litter-count"]
+  },
+  {
+    "question": "Cún bị rụng lông, chải lông thế nào?",
+    "expected": ["dog-groom"]
+  },
+  {
+    "question": "Cần chuẩn bị chỗ ngủ cho chó thế nào?",
+    "expected": ["dog-rest"]
+  },
+  {
+    "question": "Đánh răng cho thú cưng có cần thiết không?",
+    "expected": ["dentistry"]
+  },
+  {
+    "question": "Có phải rửa tay sau khi dọn đồ của thú cưng?",
+    "expected": ["hygiene-hands"]
+  },
+  { "question": "Chó con nên chọn loại thức ăn gì?", "expected": ["dog-food"] },
+  { "question": "Làm sao tìm lại chó đi lạc?", "expected": ["dog-ident"] },
+  { "question": "Mèo cần tiêm phòng ra sao?", "expected": ["cat-vaccine"] }
+]

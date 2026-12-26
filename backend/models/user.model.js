@@ -40,6 +40,11 @@ const userSchema = new mongoose.Schema(
       },
     ],
     lastSeen: { type: Date, default: null },
+    pinnedPost: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Post",
+      default: null,
+    },
     profileImg: {
       type: String,
       default: "",

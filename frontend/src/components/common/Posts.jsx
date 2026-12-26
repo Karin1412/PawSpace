@@ -64,7 +64,11 @@ const Posts = ({ feedType, username, userId }) => {
       {!isLoading && posts && (
         <div>
           {posts.map((post) => (
-            <Post key={post._id} post={post} />
+            <Post
+              key={post._id}
+              post={post}
+              profileView={feedType === "posts"}
+            />
           ))}
         </div>
       )}

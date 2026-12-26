@@ -4,6 +4,9 @@ import {
   getConversation,
   getRecentChats,
   markRead,
+  updateSettings,
+  clearConversation,
+  messageAction,
 } from "../controllers/conversationController.js";
 import { protectRoute } from "../middleware/protectRoute.js";
 
@@ -18,5 +21,13 @@ router.get("/conversation/:receiverId", protectRoute, getConversation);
 // Lấy danh sách các cuộc trò chuyện gần đây
 router.post("/read/:receiverId", protectRoute, markRead);
 router.get("/recent", protectRoute, getRecentChats);
+
+router.patch("/settings/:receiverId", protectRoute, updateSettings);
+router.delete("/conversation/:receiverId", protectRoute, clearConversation);
+router.patch(
+  "/conversation/:receiverId/messages/:messageId",
+  protectRoute,
+  messageAction,
+);
 
 export default router;

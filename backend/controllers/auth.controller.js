@@ -95,12 +95,10 @@ export const login = async (req, res) => {
     }
 
     if (user.locked)
-      return res
-        .status(403)
-        .json({
-          code: "ACCOUNT_LOCKED",
-          error: "Tài khoản của bạn hiện đang bị khóa.",
-        });
+      return res.status(403).json({
+        code: "ACCOUNT_LOCKED",
+        error: "Tài khoản của bạn hiện đang bị khóa.",
+      });
     await generateTokenAndSetCookie(user._id, res);
 
     res.status(200).json({

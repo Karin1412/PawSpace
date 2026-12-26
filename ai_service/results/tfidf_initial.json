@@ -1,0 +1,108 @@
+[
+  {
+    "mode": "tfidf",
+    "questions": 12,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "hit_at_1": 1.0,
+    "mean_ms": 0.59,
+    "details": [
+      {
+        "question": "Mèo không dùng khay cát thì sao?",
+        "expected": ["cat-litter"],
+        "retrieved": ["cat-litter", "cat-litter-count", "cat-adopt"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 1.09
+      },
+      {
+        "question": "Mèo con ăn gì?",
+        "expected": ["cat-food"],
+        "retrieved": ["cat-food", "cat-adopt", "cat-rest"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.51
+      },
+      {
+        "question": "Chó cần đi dạo không?",
+        "expected": ["dog-exercise"],
+        "retrieved": ["dog-exercise", "vet-consult", "dog-vet"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.48
+      },
+      {
+        "question": "Tôi vừa nhận nuôi mèo, cần chuẩn bị gì?",
+        "expected": ["cat-adopt"],
+        "retrieved": ["cat-adopt", "adopt-plan"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.51
+      },
+      {
+        "question": "Nhà có hai mèo cần bao nhiêu khay cát?",
+        "expected": ["cat-litter-count"],
+        "retrieved": ["cat-litter-count"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.52
+      },
+      {
+        "question": "Cún bị rụng lông, chải lông thế nào?",
+        "expected": ["dog-groom"],
+        "retrieved": ["dog-groom"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.47
+      },
+      {
+        "question": "Cần chuẩn bị chỗ ngủ cho chó thế nào?",
+        "expected": ["dog-rest"],
+        "retrieved": ["dog-rest", "hygiene-supplies", "dog-vet"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.77
+      },
+      {
+        "question": "Đánh răng cho thú cưng có cần thiết không?",
+        "expected": ["dentistry"],
+        "retrieved": ["dentistry", "dog-food"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.49
+      },
+      {
+        "question": "Có phải rửa tay sau khi dọn đồ của thú cưng?",
+        "expected": ["hygiene-hands"],
+        "retrieved": ["hygiene-hands", "hygiene-supplies"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.47
+      },
+      {
+        "question": "Chó con nên chọn loại thức ăn gì?",
+        "expected": ["dog-food"],
+        "retrieved": ["dog-food", "dog-water", "dog-groom"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.47
+      },
+      {
+        "question": "Làm sao tìm lại chó đi lạc?",
+        "expected": ["dog-ident"],
+        "retrieved": ["dog-ident"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.6
+      },
+      {
+        "question": "Mèo cần tiêm phòng ra sao?",
+        "expected": ["cat-vaccine"],
+        "retrieved": ["cat-vaccine", "prevention"],
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "milliseconds": 0.66
+      }
+    ]
+  }
+]

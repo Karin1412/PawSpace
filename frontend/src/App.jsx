@@ -62,8 +62,17 @@ function App() {
       ])
         qc.invalidateQueries({ queryKey: [key] });
     };
-    for (const event of ["message:new", "message:read", "notification:new"])
+    for (const event of [
+      "message:new",
+      "message:read",
+      "message:changed",
+      "notification:new",
+    ])
       s.on(event, refresh);
+    s.on("follow:changed", () => {
+      refresh();
+      qc.invalidateQueries({ queryKey: ["suggestedUsers"] });
+    });
     s.on("notification:read", () =>
       qc.invalidateQueries({ queryKey: ["noticeCount"] }),
     );

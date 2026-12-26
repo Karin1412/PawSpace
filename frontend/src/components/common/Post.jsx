@@ -1,6 +1,7 @@
 import { apiFetch } from "../../utils/apiFetch.js";
 import { FaRegComment } from "react-icons/fa";
 import { FaRegHeart } from "react-icons/fa";
+import { FaThumbtack } from "react-icons/fa";
 import { FaTrash } from "react-icons/fa";
 import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
@@ -10,7 +11,7 @@ import { toast } from "react-hot-toast";
 import LoadingSpinner from "./LoadingSpinner";
 import { formatPostDate } from "../../utils/date";
 
-const Post = ({ post }) => {
+const Post = ({ post, profileView = false }) => {
   const inputRef = useRef(null);
   const dialogRef = useRef(null);
   const listRef = useRef(null);
@@ -30,6 +31,25 @@ const Post = ({ post }) => {
   const isLiked = likes.includes(authUser._id);
 
   const isMyPost = authUser._id === post.user._id;
+
+  const pin = useMutation({
+    mutationFn: async () => {
+      const res = await apiFetch("/api/posts/pin/" + post._id, {
+        method: "PATCH",
+        body: JSON.stringify({ pinned: !post.profilePinned }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw Error(data.error || "Không cập nhật được bài ghim");
+      return data;
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["posts"] });
+      toast.success(
+        post.profilePinned ? "Đã bỏ ghim" : "Đã ghim lên trang cá nhân",
+      );
+    },
+    onError: (e) => toast.error(e.message),
+  });
 
   const formattedDate = formatPostDate(post.createdAt);
 
@@ -157,6 +177,21 @@ const Post = ({ post }) => {
           </Link>
         </div>
         <div className="post-body">
+          {profileView && post.profilePinned && (
+            <div
+              className="profile-pinned-label"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "#a94f28",
+                fontSize: 12,
+                fontWeight: 700,
+              }}
+            >
+              <FaThumbtack /> Bài viết nổi bật
+            </div>
+          )}
           <div className="post-heading">
             <Link to={`/profile/${postOwner.username}`} className="font-bold">
               {postOwner.fullName}
@@ -192,6 +227,13 @@ const Post = ({ post }) => {
             >
               <summary aria-label="Tùy chọn bài viết">⚙</summary>
               <div className="option-list">
+                {profileView && isMyPost && (
+                  <button disabled={pin.isPending} onClick={() => pin.mutate()}>
+                    {post.profilePinned
+                      ? "Bỏ ghim bài viết"
+                      : "Ghim lên trang cá nhân"}
+                  </button>
+                )}
                 <button
                   onClick={async () => {
                     const r = await apiFetch("/api/v2/bookmarks/" + post._id, {

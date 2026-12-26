@@ -1,3 +1,4 @@
+import { suggestedUsersPipeline } from "../lib/suggestedUsers.js";
 import { storeImage } from "../lib/utils/image.js";
 import bcrypt from "bcryptjs";
 import { v2 as cloudinary } from "cloudinary";
@@ -11,7 +12,7 @@ export const getUserProfile = async (req, res) => {
 
   try {
     const user = await User.findOne({ username, role: "user" }).select(
-      "-password",
+      "-password -pinnedPost",
     );
     if (!user) return res.status(404).json({ message: "User not found" });
 
@@ -50,6 +51,11 @@ export const followUnfollowUser = async (req, res) => {
       await User.findByIdAndUpdate(id, { $pull: { followers: req.user._id } });
       await User.findByIdAndUpdate(req.user._id, { $pull: { following: id } });
 
+      req.app
+        .get("io")
+        ?.to("user:" + req.user.id)
+        .to("user:" + id)
+        .emit("follow:changed");
       res.status(200).json({ message: "User unfollowed successfully" });
     } else {
       if (userToModify.isPrivate) {
@@ -73,6 +79,11 @@ export const followUnfollowUser = async (req, res) => {
             .to("user:" + id)
             .emit("notification:new");
         }
+        req.app
+          .get("io")
+          ?.to("user:" + req.user.id)
+          .to("user:" + id)
+          .emit("follow:changed");
         return res.json({ pending: !pending });
       }
       // Follow the user
@@ -91,6 +102,11 @@ export const followUnfollowUser = async (req, res) => {
         ?.to("user:" + userToModify._id)
         .emit("notification:new");
 
+      req.app
+        .get("io")
+        ?.to("user:" + req.user.id)
+        .to("user:" + id)
+        .emit("follow:changed");
       res.status(200).json({ message: "User followed successfully" });
     }
   } catch (error) {
@@ -101,36 +117,10 @@ export const followUnfollowUser = async (req, res) => {
 
 export const getSuggestedUsers = async (req, res) => {
   try {
-    const userId = req.user._id;
-
-    const usersFollowedByMe = await User.findById(userId).select("following");
-
-    const users = await User.aggregate([
-      {
-        $match: {
-          _id: { $ne: userId },
-          role: "user",
-          locked: { $ne: true },
-        },
-      },
-      { $sample: { size: 10 } },
-    ]);
-
-    // 1,2,3,4,5,6,
-    const filteredUsers = users.filter(
-      (user) => !usersFollowedByMe.following.includes(user._id),
-    );
-    const suggestedUsers = filteredUsers.slice(0, 4);
-
-    suggestedUsers.forEach((user) => {
-      delete user.password;
-      delete user.email;
-    });
-
-    res.status(200).json(suggestedUsers);
-  } catch (error) {
-    console.log("Error in getSuggestedUsers: ", error.message);
-    res.status(500).json({ error: error.message });
+    const candidates = await User.aggregate(suggestedUsersPipeline(req.user));
+    res.json(candidates);
+  } catch (e) {
+    res.status(500).json({ error: "Không tải được gợi ý kết nối" });
   }
 };
 

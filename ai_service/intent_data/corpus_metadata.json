@@ -1,0 +1,8 @@
+{
+  "intents": 43,
+  "documents": 47,
+  "manual_phrases": 532,
+  "synthetic_phrases": 1018,
+  "training_phrases": 1550,
+  "development_questions": 104
+}
